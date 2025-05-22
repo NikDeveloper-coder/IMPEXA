@@ -15,8 +15,6 @@ Lib/site-packages/
 *.log
 
 # Django-specific
-media/
-static_cdn/ # If you collect static files here
 
 # Operating System specific files (e.g., macOS, Windows)
 .DS_Store
