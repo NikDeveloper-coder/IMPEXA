@@ -7,9 +7,17 @@ __pycache__/
 *.pyc
 *.sqlite3 # For SQLite databases
 .venv/ # Common for virtual environments
-venv/
+venv/ # This often covers the main venv folder
+
+# Specific to Windows virtual environment structure or if venv is outside project root
+Lib/site-packages/
+
 *.log
+
 # Django-specific
 media/
 static_cdn/ # If you collect static files here
-# Ignore python virtual env installed packages
+
+# Operating System specific files (e.g., macOS, Windows)
+.DS_Store
+Thumbs.db
