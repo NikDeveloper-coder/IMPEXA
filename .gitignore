@@ -1,25 +1,16 @@
-# Byte-compiled / optimized / DLL files
+# Node.js
+node_modules/
+.env # Common for environment variables
+
+# Python
 __pycache__/
-*.py[cod]
-
-# Django-specific
-db.sqlite3
-*.sqlite3
-*.log
-*.pot
 *.pyc
+*.sqlite3 # For SQLite databases
+.venv/ # Common for virtual environments
+venv/
+*.log
+# Django-specific
 media/
-staticfiles/
-.env
-
-# VS Code / PyCharm
-.vscode/
-.idea/
-
-# OS files
-.DS_Store
-Thumbs.db
-
-# Migrations (optional - if shared via DB)
-**/migrations/*.py
-!**/migrations/__init__.py
+static_cdn/ # If you collect static files here
+# Ignore python virtual env installed packages
+Lib/site-packages/
