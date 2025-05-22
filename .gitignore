@@ -13,4 +13,3 @@ venv/
 media/
 static_cdn/ # If you collect static files here
 # Ignore python virtual env installed packages
-Lib/site-packages/
