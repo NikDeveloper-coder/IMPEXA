@@ -1,15 +1,21 @@
 {% load static %}
 
 <html>
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My App</title>
-    <link rel="stylesheet" href="{% static 'css/styles.css' %}">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>My Tailwind Project</title>
+        <link href="{% static 'css/output.css' %}" rel="stylesheet">
+    </head>
 
-    <body>
-        <h1>Welcome to My App</h1>
-        <p>This is a simple Django application.</p>
+    <body class="bg-blue-700">
+        <div class="flex items-center justify-end p-4 text-white">
+            <a href=""></a>
+            <a href="#" class="text-white-300 hover:text-white text-base font-medium px-4 py-4">UTAMA</a>
+            <a href="#" class="text-white-300 hover:text-white text-base font-medium px-4 py-2">AKADEMI</a>
+            <a href="#" class="text-white-300 hover:text-white text-base font-medium px-4 py-2">SERVICE</a>
+            <button class="text-white-400 hover:text-white text-base font-bold px-4 py-2 bg-blue-300 rounded-lg mx-20 shadow-xs">DAFTAR</button>
+        </div>
 
     </body>
 </html>

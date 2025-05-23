@@ -3,7 +3,7 @@ from django.http import HttpResponse
 
 
 def home(request):
-    return HttpResponse("WElcome to IMPEXA")
+    return render(request, 'app/index.html')
 
 def about(request):
     return render(request, 'app/about.html')
