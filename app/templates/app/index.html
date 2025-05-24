@@ -10,9 +10,9 @@
         <script src="{% static 'js/script.js'%}"></script>
     </head>
 
-    <body class="bg-blue-700 flex flex-col min-h-screen overflow-x-hidden">
+    <body class="bg-petrol-blue flex flex-col min-h-screen overflow-x-hidden">
 
-        <header class="w-full p-4 text-white relative z-20 bg-blue-700">
+        <header class="w-full p-4 text-white relative z-20 bg-petrol-blue">
             <div class="container mx-auto flex items-center justify-between"> {# Ensures space between items #}
 
                 <img src="{% static 'img/book.svg' %}"class="h-10 w-auto flex-shrink-0">
@@ -46,24 +46,20 @@
             </nav>
         </div>
 
-        <main class="flex-grow flex flex-col items-center justify-center p-4 text-white text-center">
+        <main class="flex-grow flex flex-col items-start justify-start p-4 text-white text-center mt-0">
             <div class="container mx-auto">
-                <h1 class="text-3xl font-bold mb-4">Welcome to IMPEXA!</h1>
-                <p class="mt-2 text-base max-w-2xl mx-auto">This is a centered subtitle. Your main page content goes here and will grow to push the footer down.</p>
+                <img src="{% static 'img/BANNER.jpg'%}" class="w-full h-auto mb-8 rounded-xl shadow-lg">
+                <h1 class="text-3xl font-bold font-serif ">Ramai Pelajar Kami</h1>
+                <h1 class="text-3xl font-bold mb-4 font-serif leading-snug">Memenangi Kejohanan</h1>
+                <p class="font-serif">Sertai Kejohanan Di Seluruh Dunia</p>
                 <div class="mt-8 grid grid-cols-1 md:grid-cols-2 gap-4 w-full max-w-4xl mx-auto">
-                    <div class="bg-blue-600 p-6 rounded-lg shadow-md">
-                        <h2 class="text-xl font-semibold mb-2">Feature 1</h2>
-                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
-                    </div>
-                    <div class="bg-blue-600 p-6 rounded-lg shadow-md">
-                        <h2 class="text-xl font-semibold mb-2">Feature 2</h2>
-                        <p>Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
-                    </div>
+
+
                 </div>
             </div>
         </main>
 
-        <footer class="bg-blue-900 p-4 text-white mt-8 device-width">
+        <footer class=" hidden p-4 text-white mt-8 device-width">
             <div class="container mx-auto flex flex-col md:flex-row items-center justify-between">
                 <div class="mb-4 md:mb-0 text-center md:text-left">
                     <img src="{% static 'path/to/your/footer-logo.png' %}" alt="Footer Logo" class="h-8 w-auto mx-auto md:mx-0 mb-2">
