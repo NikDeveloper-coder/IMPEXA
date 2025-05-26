@@ -7,3 +7,6 @@ def home(request):
 
 def about(request):
     return render(request, 'app/about.html')
+
+def test(request):
+    return render(request, 'app/testing.html')
