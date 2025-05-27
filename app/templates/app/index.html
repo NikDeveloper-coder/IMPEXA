@@ -149,9 +149,53 @@
         <footer class="p-4 text-white mt-8 device-width">
             <div class="container mx-auto flex flex-col md:flex-row items-center justify-between">
                 <div class="mb-4 md:mb-0 text-center md:text-left">
-                    <img src="{% static 'path/to/your/footer-logo.png' %}" alt="Footer Logo" class="h-8 w-auto mx-auto md:mx-0 mb-2">
-                    <p class="text-sm">&copy; 2025 IMPEPEA. All rights reserved.</p>
+                    <a href="index.html" class="flex items-center">
+                        <img src="{% static 'img/fann-academy-chess-training-center-white-logo.png' %}" alt="Footer Logo" class="h-10 me-3">
+                        <span class="self-center text-2xl font-semibold whitespace-nowrap dark:text-white">Super Fann Academy</span>
+                    </a>
                 </div>
+
+                <div class="grid grid-cols-2 gap-8 sm:gap-6 sm:grid-cols-3">
+                    <div>
+                        <h1 class="mb-6 text-2xl font-semibold text-gray-900 uppercase dark:text-whit font-large">AKADEMI</h1>
+                        <ul class="text-gray-500 dark:text-gray-400 font-medium">
+                            <li class="mb-4">
+                                <a href="" class="hover:underline">| Kenali Jurulatih</a>
+                            </li>
+                            <li class="mb-4">
+                                <a href="" class="hover:underline">| Program & Kejohanan</a>
+                            </li>
+                            <li class="mb-4">
+                                <a href="" class="hover:underline">| Pencapaian Pelajar</a>
+                            </li>
+                            <li class="mb-4">
+                                <a href="" class="hover:underline">| Kerjaya</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h1 class="mb-6 text-2xl font-semibold text-gray-900 uppercase dark:text-whit font-large">Servis</h1>
+                        <ul class="text-gray-500 dark:text-gray-400 font-medium">
+                            <li class="mb-4">
+                                <a href="" class="hover: underline">| Kelas Online</a>
+                            </li>
+                            <li class="mb-4">
+                                <a href="" class="hover: underline">| Kelas Bersemuka</a>
+                            </li>
+                            <li class="mb-4">
+                                <a href="" class="hover: underline">| Kem Cuti Sekolah</a>
+                            </li>
+                            <li class="mb-4">
+                                <a href="" class="hover: underline">| Kejohanan Catur</a>
+                            </li>
+                            <li class="mb-4">
+                                <a href="" class="hover: underline">| Chess Puzzle</a>
+                            </li>
+                        </ul>
+                    </div>
+
+                </div>
+
                 <div class="flex flex-col md:flex-row md:items-center md:justify-end md:space-x-4 w-full md:w-auto">
                     <nav class="flex flex-col md:flex-row md:space-x-4 mb-4 md:mb-0 text-center md:text-left">
                         <a href="#" class="text-white-300 hover:text-white font-medium text-sm py-1 md:py-0 transition duration-300 ease-in-out">Terms of Service</a>
@@ -161,5 +205,7 @@
                 </div>
             </div>
         </footer>
+
+        
     </body>
 </html>

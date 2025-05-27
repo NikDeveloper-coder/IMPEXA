@@ -3,6 +3,10 @@ module.exports = {
     './app/templates/**/*.html',
     './app/static/js/**/*.js'
   ],
+  safelist: [
+        'rounded-2xl',
+        'rounded-3xl',
+      ],
   theme: {
     extend: {
       colors: {
@@ -33,6 +37,7 @@ module.exports = {
         '9': '2.25rem',
         '10': '2.5rem',
       },
+      
     },
   },
   plugins: [],
