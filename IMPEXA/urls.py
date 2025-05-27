@@ -1,11 +1,17 @@
 
 from django.contrib import admin
-from django.urls import path
+from django.urls import path,include
 from app import views
 
 urlpatterns = [
     path('admin/', admin.site.urls),
     path('', views.home, name='home'),
     path('contact/', views.about, name='about'),
-    path('test/', views.test, name='test')
+    path('test/', views.test, name='test'),
+    path('superadmin/', include('app.urls')),
+    path('accounts/', include('django.contrib.auth.urls')), # Your custom admin panel URLs # Add this line for Django's built-in auth URLs
+    # Add other public-facing URLs here
+
 ]
+
+# Serve static files in development
