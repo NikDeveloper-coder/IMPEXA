@@ -6,7 +6,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Super Fann Academy - Home</title>
     <link href="{% static 'css/output.css' %}" rel="stylesheet">
-    <link href="{% static 'css/style.css' %}" rel="stylesheet" >
+    <link href="{% static 'css/style.css' %}" rel="stylesheet">
+    <script src="{% static 'js/script.js' %}" defer></script>
+    
 
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
@@ -40,6 +42,7 @@
             </button>
         </div>
         <div id="mobile-menu" class="hidden md:hidden bg-white mt-2 py-2 shadow-lg rounded-b-lg">
+            <button id="close-mobile-menu" class="absolute top-2 right-4 text-gray-800 text-3xl">&times;</button>
             <ul class="flex flex-col items-center space-y-3">
                 <li><a href="{% url 'home' %}" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Akademi</a></li>
                 <li><a href="#about" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Servis</a></li>
@@ -301,20 +304,69 @@
 
 <!--SECTION JURULATIH-->
 
-    <section id="jurulatih" class="py-16 bg-blue-900">
+    <section id="jurulatih" class="py-16 bg-blue-600">
         <div class="container mx-auto px-4 text-center">
             <h2 class="text-3xl md:text-4xl font-bold text-white mb-10">
                 Jurulatih
             </h2>
         </div>
+        <h1 class="about-title">OUR TEAM</h1>
 
+        <div class="carousel-container">
+            <button class="nav-arrow left">‹</button>
+            <div class="carousel-track">
+                <div class="card" data-index="0">
+                    <img src="{% static 'img/Coach Aiman.png' %}" alt="Team Member 1">
+                </div>
+                <div class="card" data-index="1">
+                    <img src="{% static 'img/Coach Amin.png' %}" alt="Team Member 2">
+                </div>
+                <div class="card" data-index="2">
+                    <img src="{% static 'img/Coach Fadzli.png' %}" alt="Team Member 3">
+                </div>
+                <div class="card" data-index="3">
+                    <img src="{% static 'img/Coach Faiz.png' %}" alt="Team Member 4">
+                </div>
+                <div class="card" data-index="4">
+                    <img src="{% static 'img/Coach Hani.png' %}" alt="Team Member 5">
+                </div>
+                <div class="card" data-index="5">
+                    <img src="{% static 'img/Coach Joe.png' %}" alt="Team Member 6">
+                </div>
+                <div class="card" data-index="6">
+                    <img src="{% static 'img/Coach Khairi.png' %}" alt="Team Member 7">
+                </div>
+                <div class="card" data-index="7">
+                    <img src="{% static 'img/Coach Muaz.png' %}" alt="Team Member 8">
+                </div>
+                <div class="card" data-index="8">
+                    <img src="{% static 'img/Coach Yamin.png' %}" alt="Team Member 9">
+                </div>
+                
+            </div>
+            <button class="nav-arrow right bg-white">›</button>
+        </div>
+
+        <div class="member-info">
+            <h2 class="member-name"></h2>
+            <p class="member-role"></p>
+        </div>
+
+        <div class="dots">
+            <div class="dot active" data-index="0"></div>
+            <div class="dot" data-index="1"></div>
+            <div class="dot" data-index="2"></div>
+            <div class="dot" data-index="3"></div>
+            <div class="dot" data-index="4"></div>
+            <div class="dot" data-index="5"></div>
+        </div>
     </section>
 
 
     <section id="contact" class="py-16 bg-gray-100">
         <div class="container mx-auto px-4 text-center">
             <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-10">
-                Lokasi Super Fann Academy
+                Lokasi Fann Academy
             </h2>
             <div class="bg-white p-4 rounded-lg shadow-lg max-w-3xl mx-auto">
                 <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3972.5976675410084!2d103.1389470123216!3d5.325277035900752!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31b7bf23c9792c69%3A0x38ff209af0ae129f!2sFANN%20ACADEMY!5e0!3m2!1sen!2smy!4v1748350574548!5m2!1sen!2smy" 
