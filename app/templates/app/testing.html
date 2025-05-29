@@ -15,7 +15,7 @@
     <link rel="stylesheet" href="{% static 'css/slider.css' %}">
 </head>
 <body class="font-poppins text-gray-800">
-    <header class="bg-white shadow-md py-4 sticky top-0 z-50">
+    <header class="shadow-md py-4 sticky top-0 z-50">
         <div class="container mx-auto px-4 flex justify-between items-center">
             <a href="{% url 'home' %}" class="flex items-center space-x-2"> {# Assuming 'home' is a Django URL name #}
                 <img src="{% static 'img/fann-academy-chess-training-center-white-logo.png' %}" alt="Super Fann Academy Logo" class="h-10">
@@ -31,11 +31,11 @@
                     <li><a href="#contact" class="text-gray-600 hover:text-blue-600 hover:bg-gray-100 font-medium">Kontak</a></li>
                 </ul>
             </nav>
-            <a href="https://wa.me/60145349093?text=Hello%2C%20I%20Saya%20nak%20daftar!">
-                <button class="bg-blue-600 text-white px-5 py-2 rounded-full font-semibold hover:bg-blue-700 transition duration-300">
+            <a href="https://wa.me/60145349093?text=Hello%2C%20I%20Saya%20nak%20daftar!" class="relative z-10">
+                <button class="bg-bright-blue text-black px-5 py-2 rounded-full font-semibold hover:bg-bright-sky-blue transition duration-300">
                 Daftar Sekarang
                 </button>
-            </a>
+            </a>    
             
 
             <button class="md:hidden text-gray-800 text-2xl" id="mobile-menu-button">

@@ -11,6 +11,7 @@ module.exports = {
     extend: {
       colors: {
         'petrol-blue': '#004D5B',
+        'bright-blue': '#39b5ff'
       },
       letterSpacing: {
         tightest: '-0.075em',
