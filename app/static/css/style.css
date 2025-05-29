@@ -140,7 +140,7 @@
 	top: 100%;
 	width: 100px;
 	height: 2px;
-	background: rgb(8, 42, 123);
+	background: rgb(255, 255, 255);
 }
 
 .member-name::before {
@@ -173,13 +173,13 @@
 	width: 12px;
 	height: 12px;
 	border-radius: 50%;
-	background: rgba(8, 42, 123, 0.2);
+	background: rgb(139, 135, 135);
 	cursor: pointer;
 	transition: all 0.3s ease;
 }
 
 .dot.active {
-	background: rgb(8, 42, 123);
+	background: rgb(255, 255, 255);
 	transform: scale(1.2);
 }
 
