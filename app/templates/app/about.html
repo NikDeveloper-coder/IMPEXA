@@ -1,17 +1,243 @@
-{% load static%}
+{% load static %}
+{% load admin_filters %} {# Required if you use 'get_item' or other custom filters here #}
 
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Tailwind Project</title>
-    <link href="{% static 'css/output.css' %}" rel="stylesheet">
+    <title>About Us - Impexa</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            margin: 0;
+            padding: 20px;
+            background-color: #f8f8f8;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 2.8em;
+            border-bottom: 2px solid #e0e0e0;
+            padding-bottom: 15px;
+        }
+        h2 {
+            color: #34495e;
+            margin-top: 40px;
+            margin-bottom: 15px;
+            font-size: 2em;
+        }
+        h3 {
+            color: #555;
+            margin-top: 25px;
+            margin-bottom: 10px;
+            font-size: 1.5em;
+        }
+        p {
+            margin-bottom: 15px;
+            line-height: 1.7;
+        }
+        .about-section-item {
+            margin-bottom: 30px;
+            padding: 20px;
+            border: 1px solid #e0e0e0;
+            border-radius: 6px;
+            background-color: #fdfdfd;
+        }
+        .about-section-item img,
+        .test-section img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+            margin: 20px auto;
+            border-radius: 4px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        a {
+            color: #007bff;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+        a:hover {
+            color: #0056b3;
+            text-decoration: underline;
+        }
+
+        /* Styles for the Test Section */
+        .test-section {
+            background-color: #e6f7ff; /* Light blue background */
+            border: 1px dashed #99ccff; /* Dashed border */
+            padding: 25px;
+            margin-top: 50px;
+            border-radius: 10px;
+        }
+        .test-section h2 {
+            color: #0056b3;
+            text-align: center;
+            border-bottom: 1px solid #b3d9ff;
+        }
+        .test-section ul {
+            list-style: none;
+            padding: 0;
+        }
+        .test-section li {
+            background-color: #f0faff;
+            border: 1px solid #cceeff;
+            padding: 15px;
+            margin-bottom: 10px;
+            border-radius: 5px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            flex-wrap: wrap; /* Allow wrapping for smaller screens */
+        }
+        .test-section li h4 {
+            margin: 0;
+            color: #336699;
+            flex-basis: 100%; /* Title takes full width on its line */
+        }
+        .test-section li p {
+            margin: 5px 0;
+            font-size: 0.95em;
+        }
+        .test-section li img {
+            flex-shrink: 0; /* Don't let image shrink too much */
+            width: 100px; /* Fixed width for preview */
+            height: 100px; /* Fixed height for preview */
+            object-fit: cover; /* Cover the area, crop if necessary */
+            border-radius: 5px;
+        }
+    </style>
 </head>
 <body>
-    <h1 class="text-3xl font-bold text-green-700">Welcome to my project!</h1>
-    <button class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded">
-        Click me
-    </button>
+    <div class="container">
+        <h1>About Impexa</h1>
+
+        <button class="bg-bright-sky-blue text-white">Daftar Sekarang</button>
+
+        {# Display Our Story section #}
+        {% if about_us_data.OUR_STORY %}
+            <div class="about-section-item">
+                <h2>Our Story</h2>
+                {% if about_us_data.OUR_STORY.title %}
+                    <h3>{{ about_us_data.OUR_STORY.title }}</h3>
+                {% endif %}
+                <div>{{ about_us_data.OUR_STORY.content|safe }}</div>
+                {% if about_us_data.OUR_STORY.image %}
+                    <img src="{{ about_us_data.OUR_STORY.image.url }}" alt="Our Story Image">
+                {% endif %}
+            </div>
+        {% endif %}
+
+        {# Display Mission & Vision section #}
+        {% if about_us_data.MISSION_VISION %}
+            <div class="about-section-item">
+                <h2>Mission & Vision</h2>
+                {% if about_us_data.MISSION_VISION.title %}
+                    <h3>{{ about_us_data.MISSION_VISION.title }}</h3>
+                {% endif %}
+                <div>{{ about_us_data.MISSION_VISION.content|safe }}</div>
+                {% if about_us_data.MISSION_VISION.image %}
+                    <img src="{{ about_us_data.MISSION_VISION.image.url }}" alt="Mission & Vision Image">
+                {% endif %}
+            </div>
+        {% endif %}
+
+        {# Display Values section #}
+        {% if about_us_data.VALUES %}
+            <div class="about-section-item">
+                <h2>Our Values</h2>
+                {% if about_us_data.VALUES.title %}
+                    <h3>{{ about_us_data.VALUES.title }}</h3>
+                {% endif %}
+                <div>{{ about_us_data.VALUES.content|safe }}</div>
+                {% if about_us_data.VALUES.image %}
+                    <img src="{{ about_us_data.VALUES.image.url }}" alt="Our Values Image">
+                {% endif %}
+            </div>
+        {% endif %}
+
+        {# Display Team section #}
+        {% if about_us_data.TEAM %}
+            <div class="about-section-item">
+                <h2>Our Team</h2>
+                {% if about_us_data.TEAM.title %}
+                    <h3>{{ about_us_data.TEAM.title }}</h3>
+                {% endif %}
+                <div>{{ about_us_data.TEAM.content|safe }}</div>
+                {% if about_us_data.TEAM.image %}
+                    <img src="{{ about_us_data.TEAM.image.url }}" alt="Our Team Image">
+                {% endif %}
+            </div>
+        {% endif %}
+
+        {# Display Contact Info section #}
+        {% if about_us_data.CONTACT_INFO %}
+            <div class="about-section-item">
+                <h2>Contact Information</h2>
+                {% if about_us_data.CONTACT_INFO.title %}
+                    <h3>{{ about_us_data.CONTACT_INFO.title }}</h3>
+                {% endif %}
+                <div>{{ about_us_data.CONTACT_INFO.content|safe }}</div>
+                {% if about_us_data.CONTACT_INFO.image %}
+                    <img src="{{ about_us_data.CONTACT_INFO.image.url }}" alt="Contact Info Image">
+                {% endif %}
+            </div>
+        {% endif %}
+
+        ---
+
+        <div class="test-section">
+            <h2>--- Testing All Learning Overview Images ---</h2>
+            {% if learning_overview_images_for_test %}
+                <ul>
+                    {% for image in learning_overview_images_for_test %}
+                        <li>
+                            {% if image.image %}
+                                <img src="{{ image.image.url }}" alt="{{ image.title|default:'No Title' }}">
+                            {% endif %}
+                        </li>
+                    {% endfor %}
+                </ul>
+            {% else %}
+                <p>No Learning Overview Images to display for testing.</p>
+            {% endif %}
+
+            <h2>--- Testing All Programs & Tournaments ---</h2>
+            {% if all_programs_for_test %}
+                <ul>
+                    {% for program in all_programs_for_test %}
+                        <li>
+                            {% if program.image %}
+                                <img src="{{ program.image.url }}" alt="{{ program.title|default:'No Title' }}">
+                            {% endif %}
+                            <div>
+                                <h4>{{ program.title }}</h4>
+                                <p>Type: {{ program.get_type_display }}</p> {# Corrected from get_program_type_display #}
+                                <p>Description: {{ program.description }}</p>
+                                <p>Details: {{ program.details }}</p>
+                                <p>ID: {{ program.id }}</p>
+                            </div>
+                        </li>
+                    {% endfor %}
+                </ul>
+            {% else %}
+                <p>No Programs or Tournaments to display for testing.</p>
+            {% endif %}
+        </div>
+
+        <p style="text-align: center; margin-top: 40px;"><a href="">Back to Home</a></p>
+    </div>
 </body>
 </html>

@@ -1,0 +1,76 @@
+/* Slider Container */
+.slider-container {
+    position: relative;
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+    overflow: hidden;
+    padding: 20px 0;
+}
+
+/* Slider Track */
+.slider {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+}
+
+/* Individual Card */
+.card {
+    flex: 0 0 100%; /* Default to one card per view */
+    margin: 0 10px; 
+    box-sizing: border-box;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+/* Navigation Buttons */
+.prev-button,
+.next-button {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    border-radius: 50%;
+    font-size: 1.5rem;
+    z-index: 10;
+    transition: background-color 0.3s ease;
+}
+
+.prev-button:hover,
+.next-button:hover {
+    background-color: rgba(0, 0, 0, 0.7);
+}
+
+.prev-button {
+    left: 10px;
+}
+
+.next-button {
+    right: 10px;
+}
+
+/* Responsive adjustments */
+@media (min-width: 768px) {
+    .card {
+        flex: 0 0 calc(50% - 20px); /* Two cards per view on medium screens */
+    }
+    .slider {
+        justify-content: flex-start; /* Align cards to the start */
+    }
+}
+
+@media (min-width: 1024px) {
+    .card {
+        flex: 0 0 calc(33.333% - 20px); /* Three cards per view on large screens */
+    }
+}
