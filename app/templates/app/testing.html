@@ -14,11 +14,14 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
 </head>
 <body class="font-poppins text-gray-800">
+
+    <!--HEADER-->
+
     <header class="bg-white shadow-md py-4 sticky top-0 z-50">
         <div class="container mx-auto px-4 flex justify-between items-center">
             <a href="{% url 'home' %}" class="flex items-center space-x-2"> {# Assuming 'home' is a Django URL name #}
                 <img src="{% static 'img/fann-academy-chess-training-center-white-logo.png' %}" alt="Super Fann Academy Logo" class="h-10">
-                <span class="text-xl font-bold text-gray-800 hidden md:block">FANN ACADEMY</span>
+                <span class="text-xl font-bold text-blue-600 hidden md:block">Fann</span><span class="text-xl font-bold text-gray-800 hidden md:block">Academy</span>
             </a>
 
             <nav class="hidden md:block">
@@ -31,7 +34,7 @@
                 </ul>
             </nav>
             <a href="https://wa.me/60145349093?text=Hello%2C%20I%20Saya%20nak%20daftar!">
-                <button class="bg-blue-600 text-white px-5 py-2 rounded-full font-semibold hover:bg-blue-700 transition duration-300">
+                <button class="bg-petrol-blue text-white px-5 py-2 rounded-full font-semibold hover:bg-blue-700 transition duration-300">
                 Daftar Sekarang
                 </button>
             </a>
@@ -53,13 +56,15 @@
         </div>
     </header>
 
-    <section class="relative bg-blue-900 py-10 md:py-16 overflow-hidden">
+    <!--BANNER-->
+
+    <section class="relative bg-petrol-blue py-10 md:py-16 overflow-hidden">
         <div class="container mx-auto px-4 relative z-10" >
             <img src="{% static 'img/BANNER.jpg' %}" alt="Super Fann Academy Banner" class="w-full h-auto object-cover" style="border-radius: 30px;">
         </div>
     </section>
 
-
+    <!--ABOUT US-->
     <section id="about" class="py-16 bg-white">
         <div class="container mx-auto px-4">
             <h2 class="text-3xl md:text-4xl font-bold text-gray-800 text-center mb-12">
@@ -93,6 +98,8 @@
             </div>
         </div>
     </section>
+
+    <!--KELEBIHAN-->
 
     <section class="bg-blue-900 text-white py-16">
         <div class="container mx-auto px-4 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
@@ -138,22 +145,9 @@
         </div>
     </section>
 
-    <section class="bg-blue-600 text-white py-12">
-        <div class="container mx-auto px-4 flex flex-col md:flex-row items-center justify-between text-center md:text-left">
-            <div class="mb-6 md:mb-0 md:w-3/4">
-                <h2 class="text-3xl font-bold mb-2">Siap Melangkah ke Level Selanjutnya?</h2>
-                <p class="text-lg">Dapatkan panduan lengkap dan strategi terbaik dari master catur kami.</p>
-            </div>
-            <div class="md:w-1/4 flex justify-center md:justify-end">
-                <a href="https://wa.me/60145349093?text=Hello%2C%20I%20Saya%20nak%20daftar!">
-                    <button class="bg-white text-blue-600 px-6 py-3 rounded-full font-semibold hover:bg-gray-100 transition duration-300">
-                    Daftar Sekarang
-                    </button>
-                </a>
-                
-            </div>
-        </div>
-    </section>
+    
+
+    <!--ALBUM-->
 
     <section class="py-16 bg-gray-50">
         <div class="container mx-auto px-4 text-center">
@@ -304,15 +298,16 @@
 
 <!--SECTION JURULATIH-->
 
-    <section id="jurulatih" class="py-16 bg-blue-600">
+    <section id="jurulatih" class="py-16 bg-gray-100">
         <div class="container mx-auto px-4 text-center">
             <h2 class="text-3xl md:text-4xl font-bold text-white mb-10">
                 Jurulatih
             </h2>
         </div>
-        <h1 class="about-title">OUR TEAM</h1>
+        
 
         <div class="carousel-container">
+            
             <button class="nav-arrow left">‹</button>
             <div class="carousel-track">
                 <div class="card" data-index="0">
@@ -380,12 +375,13 @@
     </section>
 
 
-    <footer class="bg-blue-900 text-gray-300 py-12">
+    <footer class="bg-petrol-blue text-gray-300 py-12">
         <div class="container mx-auto px-4 grid grid-cols-1 md:grid-cols-4 gap-8">
             <div>
                 <a href="{% url 'home' %}" class="flex items-center space-x-2 mb-4">
                     <img src="{% static 'img/fann-academy-chess-training-center-white-logo.png' %}" alt="Super Fann Academy Logo" class="h-10">
-                    <span class="text-xl font-bold text-white">Fann Academy</span>
+                    <span class="text-xl font-bold" style="color: #39b5ff;">Fann</span>
+                    <span class="text-xl font-bold text-white">Academy</span>
                 </a>
                 <p class="text-sm">Membangun Juara Catur Masa Depan.</p>
             </div>
