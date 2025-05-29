@@ -8,6 +8,8 @@
     <link href="{% static 'css/output.css' %}" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="{% static 'css/slider.css' %}">
+    <link rel="stylesheet" href="{% static 'css/styles.css' %}">
 </head>
 <body class="font-poppins text-gray-800">
     <header class="bg-white shadow-md py-4 sticky top-0 z-50">
@@ -180,7 +182,7 @@
                         <p class="text-white text-lg font-semibold">Turnamen</p>
                     </div>
                 </div>
-                 <div class="relative group rounded-lg overflow-hidden shadow-md">
+                <div class="relative group rounded-lg overflow-hidden shadow-md">
                     <img src="{% static 'images/chess-discussion.jpg' %}" alt="Diskusi Catur" class="w-full h-48 object-cover transform group-hover:scale-105 transition duration-300">
                     <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition duration-300">
                         <p class="text-white text-lg font-semibold">Diskusi</p>
@@ -297,6 +299,40 @@
         </div>
     </section>
 
+    <section id="testimoni" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-10">
+                Coaches
+            </h2>
+            <div class="slider-container">
+                <div class="slider">
+                    <div class="card bg-white p-6 rounded-lg shadow-lg">
+                        <img src="https://placehold.co/100x100/E0F2F7/000?text=P1" alt="Student 1" class="w-24 h-24 rounded-full mx-auto mb-4 object-cover">
+                        <p class="text-gray-700 italic mb-4">"Lorem Ipsum"</p>
+                        <p class="font-semibold text-gray-800">- Ahmad, 10 Tahun</p>
+                    </div>
+                    <div class="card bg-white p-6 rounded-lg shadow-lg">
+                        <img src="https://placehold.co/100x100/E0F2F7/000?text=P2" alt="Student 2" class="w-24 h-24 rounded-full mx-auto mb-4 object-cover">
+                        <p class="text-gray-700 italic mb-4">"Fann Academy bukan hanya mengajar catur, tapi juga mengajarkan saya untuk berpikir strategis dalam kehidupan. Lingkungan belajarnya sangat positif dan mendukung."</p>
+                        <p class="font-semibold text-gray-800">- Siti, 12 Tahun</p>
+                    </div>
+                    <div class="card bg-white p-6 rounded-lg shadow-lg">
+                        <img src="https://placehold.co/100x100/E0F2F7/000?text=P3" alt="Student 3" class="w-24 h-24 rounded-full mx-auto mb-4 object-cover">
+                        <p class="text-gray-700 italic mb-4">"Turnamen internal yang diadakan sangat seru dan menantang. Saya belajar banyak dari setiap pertandingan dan mendapatkan teman-teman baru."</p>
+                        <p class="font-semibold text-gray-800">- Mei Ling, 9 Tahun</p>
+                    </div>
+                    <div class="card bg-white p-6 rounded-lg shadow-lg">
+                        <img src="https://placehold.co/100x100/E0F2F7/000?text=P4" alt="Student 4" class="w-24 h-24 rounded-full mx-auto mb-4 object-cover">
+                        <p class="text-gray-700 italic mb-4">"Sebagai orang tua, saya melihat perkembangan yang luar biasa pada anak saya setelah bergabung dengan Fann Academy. Dia menjadi lebih fokus dan disiplin."</p>
+                        <p class="font-semibold text-gray-800">- Ibu Budi, Orang Tua</p>
+                    </div>
+                </div>
+                <button class="prev-button"><i class="fas fa-chevron-left"></i></button>
+                <button class="next-button"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
     <section id="contact" class="py-16 bg-gray-100">
         <div class="container mx-auto px-4 text-center">
             <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-10">
@@ -313,7 +349,7 @@
         </div>
     </section>
 
-
+    
     <footer class="bg-blue-900 text-gray-300 py-12">
         <div class="container mx-auto px-4 grid grid-cols-1 md:grid-cols-4 gap-8">
             <div>
@@ -360,6 +396,7 @@
         </div>
     </footer>
 
+    <script src="{% static 'js/slider.js' %}"></script>
     <script>
         document.addEventListener('DOMContentLoaded', function() {
             const mobileMenuButton = document.getElementById('mobile-menu-button');
