@@ -15,12 +15,12 @@
     
 </head>
 <body class="font-poppins text-gray-800">
-    <header class="bg-petrol-blue py-4 sticky top-0 z-50">
+    <header class="bg-petrol-blue py-4 sticky top-0 z-50" id="top"> 
         <div class="container mx-auto px-4 flex justify-between items-center">
-            <a href="{% url 'home' %}" class="flex items-center space-x-2"> {# Assuming 'home' is a Django URL name #}
+            <a href="#top" class="flex items-center space-x-2"> {# Assuming 'home' is a Django URL name #}
                 <img src="{% static 'img/fann-academy-chess-training-center-white-logo.png' %}" alt="Super Fann Academy Logo" class="h-10">
-                <span class="text-xl font-bold hidden md:block" style="color: #39b5ff; text-shadow: 2px 2px 0px black;">Fann</span>
-                <span class="text-xl font-bold text-white hidden md:block">Academy</span>
+                <span class="text-xl font-bold hidden md:block mb-1" style="color: #39b5ff; text-shadow: 2px 2px 0px black;">Fann</span>
+                <span class="text-xl font-bold text-white hidden md:block mb-1">Academy</span>
             </a>
 
             <nav class="hidden md:block">
@@ -66,33 +66,29 @@
     <!--ABOUT US-->
     <section id="about" class="py-16 bg-bright-blue">
         <div class="container mx-auto px-4">
-            <h2 class="text-3xl md:text-4xl font-bold text-gray-800 text-center mb-12">
-                Tentang Kami Fann Academy
-            </h2>
+            <img src="{% static 'img/fann-academy-terengganu-chess-trainning-academy-belajar-strategi-bermain-chess-mudah-sertai-kami-02.png' %}" alt="">
+            
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 items-stretch">
                 <div class="bg-gray-50 p-6 rounded-lg shadow-md flex flex-col h-full">
-                    <img src="{% static 'images/about-history.jpg' %}" alt="Gambar Akademi" class="w-full h-48 object-cover rounded-md mb-4">
-                    <h3 class="text-xl font-semibold text-gray-800 mb-2">Sejarah & Misi Kami</h3>
+                    <img src="{% static 'img/instructor-teaching.jpg' %}" alt="Silibus" class="w-full h-48 object-cover rounded-md mb-4">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-2">Silibus</h3>
                     <p class="text-gray-600 flex-grow">
-                        Didirikan dengan passion untuk catur, Funn Academy bertujuan untuk mengembangkan potensi setiap siswa dalam seni catur, membekali mereka dengan keterampilan berpikir kritis, strategi, dan mentalitas juara. Kami percaya catur adalah lebih dari sekadar permainan; ini adalah alat untuk pengembangan diri.
+                        Pembelajaran tersusun yang terbukti dalam melahirkan ramai juara catur
                     </p>
-                    <button class="mt-4 text-blue-600 hover:text-blue-800 font-medium self-start">Baca Selengkapnya <i class="fas fa-arrow-right ml-1 text-sm"></i></button>
                 </div>
                 <div class="bg-gray-50 p-6 rounded-lg shadow-md flex flex-col h-full">
-                    <img src="{% static 'images/about-team.jpg' %}" alt="Tim Pengajar" class="w-full h-48 object-cover rounded-md mb-4">
-                    <h3 class="text-xl font-semibold text-gray-800 mb-2">Tim Pengajar Berpengalaman</h3>
+                    <img src="{% static 'img/about-team.jpg' %}" alt="Team Pengajar" class="w-full h-48 object-cover rounded-md mb-4">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-2">Barisan Pengajar Berpengalaman</h3>
                     <p class="text-gray-600 flex-grow">
-                        Para pelatih kami adalah master catur dengan pengalaman bertahun-tahun dalam melatih dan membimbing berbagai level pemain, dari pemula hingga tingkat lanjut. Mereka berdedikasi untuk menciptakan lingkungan belajar yang inspiratif dan suportif, memastikan setiap pelajar mendapatkan bimbingan personal.
+                        Mempunyai barisan jurulatih berpengalaman dan bertauliah (FIDE Instructor)
                     </p>
-                    <button class="mt-4 text-blue-600 hover:text-blue-800 font-medium self-start">Baca Selengkapnya <i class="fas fa-arrow-right ml-1 text-sm"></i></button>
                 </div>
                 <div class="bg-gray-50 p-6 rounded-lg shadow-md flex flex-col h-full">
-                    <img src="{% static 'images/about-facilities.jpg' %}" alt="Lingkungan Belajar" class="w-full h-48 object-cover rounded-md mb-4">
-                    <h3 class="text-xl font-semibold text-gray-800 mb-2">Fasilitas Modern</h3>
+                    <img src="{% static 'img/pertandingan.jpg' %}" alt="Pertandingan" class="w-full h-48 object-cover rounded-md mb-4">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-2">Peluang Pertandingan</h3>
                     <p class="text-gray-600 flex-grow">
-                        Kami menyediakan lingkungan belajar yang nyaman dan didukung oleh fasilitas modern, termasuk ruang kelas yang dilengkapi dengan papan catur digital, proyektor, dan akses ke database permainan catur profesional. Fasilitas ini dirancang untuk memaksimalkan pengalaman belajar.
+                        Berpeluang untuk menyertai kejohanan seluruh Malaysia dan menambah sijil kokurikulum
                     </p>
-                    <button class="mt-4 text-blue-600 hover:text-blue-800 font-medium self-start">Baca Selengkapnya <i class="fas fa-arrow-right ml-1 text-sm"></i></button>
                 </div>
             </div>
         </div>
@@ -150,56 +146,61 @@
 
     <section class="py-16" id="album" style="background-color: #39b5ff;">
         <div class="container mx-auto px-4 text-center">
-            <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-10">
-                Album
-            </h2>
+            <img src="{% static 'img/TAJUK - GAMBAR KEJOHANAN.png' %}" alt="">
+            
             <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
                 <div class="relative group rounded-lg overflow-hidden shadow-md bg-gray-100">
-                    <img src="{% static 'images/learning-session1.jpg' %}" alt="Sesi Belajar Catur" class="w-full h-48 object-cover transform group-hover:scale-105 transition duration-300">
+                    <img src="{% static 'img/learning-session1.jpg' %}" alt="Sesi Belajar Catur" class="w-full h-48 object-cover transform group-hover:scale-105 transition duration-300">
                     <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition duration-300">
-                        <p class="text-white text-lg font-semibold">Sesi Belajar</p>
+                        <p class="text-white text-lg font-semibold">Learning Session</p>
                     </div>
                 </div>
                 <div class="relative group rounded-lg overflow-hidden shadow-md bg-gray-100">
-                    <img src="{% static 'images/group-practice.jpg' %}" alt="Latihan Kelompok" class="w-full h-48 object-cover transform group-hover:scale-105 transition duration-300">
+                    <img src="{% static 'img/group-practice.jpg' %}" alt="Latihan Kelompok" class="w-full h-48 object-cover transform group-hover:scale-105 transition duration-300">
                     <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition duration-300">
-                        <p class="text-white text-lg font-semibold">Latihan Kelompok</p>
+                        <p class="text-white text-lg font-semibold">Tournament</p>
                     </div>
                 </div>
                 <div class="relative group rounded-lg overflow-hidden shadow-md bg-gray-100">
-                    <img src="{% static 'images/instructor-teaching.jpg' %}" alt="Instruktur Mengajar" class="w-full h-48 object-cover transform group-hover:scale-105 transition duration-300">
+                    <img src="{% static 'img/instructor-teaching.jpg' %}" alt="Instruktur Mengajar" class="w-full h-48 object-cover transform group-hover:scale-105 transition duration-300">
                     <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition duration-300">
-                        <p class="text-white text-lg font-semibold">Instruktur</p>
+                        <p class="text-white text-lg font-semibold">Instructor</p>
                     </div>
                 </div>
                 <div class="relative group rounded-lg overflow-hidden shadow-md bg-gray-100">
-                    <img src="{% static 'images/internal-tournament.jpg' %}" alt="Turnamen Internal" class="w-full h-48 object-cover transform group-hover:scale-105 transition duration-300">
+                    <img src="{% static 'img/internal-tournament.jpg' %}" alt="Turnamen Internal" class="w-full h-48 object-cover transform group-hover:scale-105 transition duration-300">
                     <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition duration-300">
-                        <p class="text-white text-lg font-semibold">Turnamen</p>
+                        <p class="text-white text-lg font-semibold">Practice</p>
                     </div>
                 </div>
                 <div class="relative group rounded-lg overflow-hidden shadow-md bg-gray-100">
-                    <img src="{% static 'images/chess-discussion.jpg' %}" alt="Diskusi Catur" class="w-full h-48 object-cover transform group-hover:scale-105 transition duration-300">
+                    <img src="{% static 'img/chess-discussion.jpg' %}" alt="Diskusi Catur" class="w-full h-48 object-cover transform group-hover:scale-105 transition duration-300">
                     <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition duration-300">
-                        <p class="text-white text-lg font-semibold">Diskusi</p>
+                        <p class="text-white text-lg font-semibold">Discussion</p>
                     </div>
                 </div>
                 <div class="relative group rounded-lg overflow-hidden shadow-md bg-gray-100">
-                    <img src="{% static 'images/strategy-practice.jpg' %}" alt="Praktek Strategi" class="w-full h-48 object-cover transform group-hover:scale-105 transition duration-300">
+                    <img src="{% static 'img/strategy-practice.jpg' %}" alt="Praktek Strategi" class="w-full h-48 object-cover transform group-hover:scale-105 transition duration-300">
                     <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition duration-300">
-                        <p class="text-white text-lg font-semibold">Strategi</p>
+                        <p class="text-white text-lg font-semibold">Strategy Practice</p>
                     </div>
                 </div>
                 <div class="relative group rounded-lg overflow-hidden shadow-md bg-gray-100">
-                    <img src="{% static 'images/online-class.jpg' %}" alt="Kelas Online" class="w-full h-48 object-cover transform group-hover:scale-105 transition duration-300">
+                    <img src="{% static 'img/Adidas.png' %}" alt="Kelas Online" class="w-full h-48 object-cover transform group-hover:scale-105 transition duration-300">
                     <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition duration-300">
-                        <p class="text-white text-lg font-semibold">Kelas Online</p>
+                        <p class="text-white text-lg font-semibold">Online Class</p>
                     </div>
                 </div>
                 <div class="relative group rounded-lg overflow-hidden shadow-md bg-gray-100">
-                    <img src="{% static 'images/certification.jpg' %}" alt="Sertifikasi" class="w-full h-48 object-cover transform group-hover:scale-105 transition duration-300">
+                    <img src="{% static 'img/certification.jpg' %}" alt="Sertifikasi" class="w-full h-48 object-cover transform group-hover:scale-105 transition duration-300">
                     <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition duration-300">
-                        <p class="text-white text-lg font-semibold">Sertifikasi</p>
+                        <p class="text-white text-lg font-semibold">Match</p>
+                    </div>
+                </div>
+                <div class="relative group rounded-lg overflow-hidden shadow-md bg-gray-100">
+                    <img src="{% static 'img/match2.jpg' %}" alt="Sertifikasi" class="w-full h-48 object-cover transform group-hover:scale-105 transition duration-300">
+                    <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition duration-300">
+                        <p class="text-white text-lg font-semibold">Match</p>
                     </div>
                 </div>
             </div>
@@ -376,7 +377,7 @@
     <footer class="bg-petrol-blue text-gray-300 py-12" id="footer">
         <div class="container mx-auto px-4 grid grid-cols-1 md:grid-cols-4 gap-8">
             <div>
-                <a href="{% url 'home' %}" class="flex items-center space-x-2 mb-4">
+                <a href="#header" class="flex items-center space-x-2 mb-4">
                     <img src="{% static 'img/fann-academy-chess-training-center-white-logo.png' %}" alt="Super Fann Academy Logo" class="h-40">
                 </a>
                 <span class="text-xl font-bold ml-3" style="color: #39b5ff; text-shadow: 2px 2px 0px black;">Fann</span>
