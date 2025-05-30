@@ -12,7 +12,7 @@
 
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-    <link rel="stylesheet" href="{% static 'css/slider.css' %}">
+    
 </head>
 <body class="font-poppins text-gray-800">
     <header class="bg-petrol-blue py-4 sticky top-0 z-50">
@@ -25,11 +25,11 @@
 
             <nav class="hidden md:block">
                 <ul class="flex space-x-6">
-                    <li><a href="{% url 'home' %}" class="text-white hover:text-blue-600 hover:bg-gray-100 font-medium">Akademi</a></li>
-                    <li><a href="#about" class="text-white hover:text-blue-600 hover:bg-gray-100 font-medium">Servis</a></li>
-                    <li><a href="#program" class="text-white hover:text-blue-600 hover:bg-gray-100 font-medium">Program</a></li>
-                    <li><a href="#jurulatih" class="text-white hover:text-blue-600 hover:bg-gray-100 font-medium">Jurulatih</a></li>
-                    <li><a href="#contact" class="text-white hover:text-blue-600 hover:bg-gray-100 font-medium">Kontak</a></li>
+                    <li><a href="{% url 'home' %}" class="text-white hover:text-blue-300 font-medium">Akademi</a></li>
+                    <li><a href="#about" class="text-white hover:text-blue-300 font-medium">Servis</a></li>
+                    <li><a href="#program" class="text-white hover:text-blue-300 font-medium">Program</a></li>
+                    <li><a href="#jurulatih" class="text-white hover:text-blue-300 font-medium">Jurulatih</a></li>
+                    <li><a href="#footer" class="text-white hover:text-blue-300 font-medium">Kontak</a></li>
                 </ul>
             </nav>
             <a href="https://wa.me/60145349093?text=Hello%2C%20I%20Saya%20nak%20daftar!" class="relative z-10">
@@ -50,7 +50,7 @@
                 <li><a href="#about" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Servis</a></li>
                 <li><a href="#program" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Program</a></li>
                 <li><a href="#jurulatih" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Jurulatih</a></li>
-                <li><a href="#contact" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Kontak</a></li>
+                <li><a href="#footer" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Kontak</a></li>
             </ul>
         </div>
     </header>
@@ -64,7 +64,7 @@
     </section>
 
     <!--ABOUT US-->
-    <section id="about" class="py-16 bg-white">
+    <section id="about" class="py-16 bg-bright-blue">
         <div class="container mx-auto px-4">
             <h2 class="text-3xl md:text-4xl font-bold text-gray-800 text-center mb-12">
                 Tentang Kami Fann Academy
@@ -148,10 +148,10 @@
 
     <!--ALBUM-->
 
-    <section class="py-16" style="background-color: #39b5ff;">
+    <section class="py-16" id="album" style="background-color: #39b5ff;">
         <div class="container mx-auto px-4 text-center">
             <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-10">
-                Gambaran Pembelajaran
+                Album
             </h2>
             <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
                 <div class="relative group rounded-lg overflow-hidden shadow-md bg-gray-100">
@@ -205,6 +205,8 @@
             </div>
         </div>
     </section>
+
+    <!--PROGRAM-->
 
     <section id="program" class="py-16 bg-gray-300">
         <div class="container mx-auto px-4 text-center">
@@ -357,12 +359,12 @@
     </section>
 
 
-    <section id="contact" class="py-16 bg-gray-100">
+    <section id="location" class="py-16 bg-gray-100">
         <div class="container mx-auto px-4 text-center">
             <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-10">
                 Lokasi Fann Academy
             </h2>
-            <div class="bg-white p-4 rounded-lg shadow-lg max-w-3xl mx-auto">
+            <div class="bg-white p-4 rounded-lg shadow-lg max-w-3xl mx-auto overflow-hidden">
                 <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3972.5976675410084!2d103.1389470123216!3d5.325277035900752!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31b7bf23c9792c69%3A0x38ff209af0ae129f!2sFANN%20ACADEMY!5e0!3m2!1sen!2smy!4v1748350574548!5m2!1sen!2smy" 
                 width="735" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
             </div>
@@ -374,24 +376,25 @@
     </section>
 
     
-    <footer class="bg-petrol-blue text-gray-300 py-12">
+    <footer class="bg-petrol-blue text-gray-300 py-12" id="footer">
         <div class="container mx-auto px-4 grid grid-cols-1 md:grid-cols-4 gap-8">
             <div>
                 <a href="{% url 'home' %}" class="flex items-center space-x-2 mb-4">
-                    <img src="{% static 'img/fann-academy-chess-training-center-white-logo.png' %}" alt="Super Fann Academy Logo" class="h-10">
-                    <span class="text-xl font-bold" style="color: #39b5ff; text-shadow: 2px 2px 0px black;">Fann</span>
-                    <span class="text-xl font-bold text-white">Academy</span>
+                    <img src="{% static 'img/fann-academy-chess-training-center-white-logo.png' %}" alt="Super Fann Academy Logo" class="h-40">
                 </a>
-                <p class="text-sm">Membangun Juara Catur Masa Depan.</p>
+                <span class="text-xl font-bold ml-3" style="color: #39b5ff; text-shadow: 2px 2px 0px black;">Fann</span>
+                <span class="text-xl font-bold text-white">Academy</span>
+                
+                
             </div>
 
             <div>
                 <h3 class="text-lg font-semibold text-white mb-4">Akademi</h3>
                 <ul class="space-y-2 text-sm">
-                    <li><a href="{% url 'home' %}" class="hover:text-white transition duration-200">| Kenali Jurulatih</a></li>
-                    <li><a href="#about" class="hover:text-white transition duration-200">| Program & Kejohanan</a></li>
-                    <li><a href="#program" class="hover:text-white transition duration-200">| Pencapain Pelajar</a></li>
-                    <li><a href="#testimoni" class="hover:text-white transition duration-200">| Kerjaya</a></li>
+                    <li><a href="#jurulatih" class="hover:text-white transition duration-200">| Kenali Jurulatih</a></li>
+                    <li><a href="#album" class="hover:text-white transition duration-200">| Album</a></li>
+                    <li><a href="#program" class="hover:text-white transition duration-200">| Program & Kejohanan</a></li>
+                    <li><a href="#location" class="hover:text-white transition duration-200">| Lokasi</a></li>
                 </ul>
             </div>
 
@@ -421,7 +424,7 @@
         </div>
     </footer>
 
-    <script src="{% static 'js/slider.js' %}"></script>
+    
     <script>
         document.addEventListener('DOMContentLoaded', function() {
             const mobileMenuButton = document.getElementById('mobile-menu-button');

@@ -1,4 +1,8 @@
 
+html {
+    scroll-behavior: smooth;
+}
+
 .about-title {
 	font-size: 7.5rem;
 	font-weight: 900;
@@ -32,6 +36,7 @@
     margin-left: auto;
     margin-right: auto;
     /* OR shorthand: margin: 80px auto 0 auto; if you want to keep the top margin here */
+	overflow: hidden;
 }
 
 .carousel-track {
@@ -47,7 +52,7 @@
 
 .card {
 	position: absolute;
-	width: 280px;
+	width: 230px;
 	height: 380px;
 	background: white;
 	border-radius: 20px;
@@ -60,7 +65,7 @@
 .card img {
 	width: 100%;
 	height: 100%;
-	object-fit: cover;
+	object-fit: fill;
 	transition: all 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
 }
 
@@ -117,6 +122,7 @@
 	opacity: 0;
 	pointer-events: none;
 }
+
 
 .member-info {
 	text-align: center;
@@ -179,7 +185,7 @@
 }
 
 .dot.active {
-	background: rgb(255, 255, 255);
+	background: #39b5ff;
 	transform: scale(1.2);
 }
 
@@ -205,7 +211,7 @@
 }
 
 .nav-arrow:hover {
-	background: rgba(0, 0, 0, 0.8);
+	background: #39b5ff;
 	transform: translateY(-50%) scale(1.1);
 }
 
@@ -266,3 +272,4 @@
 		right: -70px;
 	}
 }
+
