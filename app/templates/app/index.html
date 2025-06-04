@@ -1,213 +1,450 @@
 {% load static %}
-
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Fann Academy</title>
-        <link href="{% static 'css/output.css' %}" rel="stylesheet">
-        <link href="{% static 'css/styles.css' %}" rel="stylesheet">
-        <script src="{% static 'js/script.js'%}"></script>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Super Fann Academy - Home</title>
+    <link href="{% static 'css/output.css' %}" rel="stylesheet">
+    <link href="{% static 'css/style.css' %}" rel="stylesheet">
+    <script src="{% static 'js/script.js' %}" defer></script>
+    
 
-    </head>
-
-    <body class="bg-petrol-blue flex flex-col min-h-screen overflow-x-hidden">
-
-        <header class="w-full p-4 text-white relative z-20 bg-petrol-blue">
-            <div class="container mx-auto flex items-center justify-between"> {# Ensures space between items #}
-
-                <img src="{% static 'img/fann-academy-chess-training-center-white-logo.png' %}"class="h-10 w-auto flex-shrink-0">
-
-                <nav class="flex items-center space-x-2 md:space-x-4 flex-grow justify-end"> {# Smaller space-x for mobile #}
-                    <a href="#" class="text-xs md:text-base text-white-300 hover:text-white font-medium px-1 py-1 transition duration-300 ease-in-out">UTAMA</a>
-                    <a href="#" class="text-xs md:text-base text-white-300 hover:text-white text-base font-medium px-1 py-1 transition duration-300 ease-in-out">AKADEMI</a>
-                    <a href="#" class="text-xs md:text-base text-white-300 hover:text-white text-base font-medium px-1 py-1 transition duration-300 ease-in-out">SERVICE</a>
-
-                    <button class="text-black bg-blue-300 hover:bg-blue-400 text-xs md:text-base font-bold px-2 py-1 rounded-lg shadow-md transition duration-300 ease-in-out ml-2 md:ml-4">DAFTAR</button> {# Smaller px, py, ml for mobile #}
-                </nav>
-
-                <button id="mobile-menu-button" class="text-black focus:outline-none ml-2"> {# Added ml-2 for spacing #}
-                    <svg class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
-                    </svg>
-                </button>
-
-            </div>
-        </header>
-
-        <div id="mobile-menu" class="hidden fixed inset-0 bg-blue-900 bg-opacity-95 z-30 transform transition-transform duration-300 ease-in-out -translate-x-full">
-            <div class="flex justify-end p-4">
-                <button id="close-mobile-menu" class="text-white text-4xl hover:text-blue-300 focus:outline-none">&times;</button>
-            </div>
-            <nav class="flex flex-col items-center justify-center h-full space-y-8">
-                <a href="#" class="text-white text-2xl font-bold hover:text-blue-300 transition duration-300 ease-in-out">UTAMA</a>
-                <a href="#" class="text-white text-2xl font-bold hover:text-blue-300 transition duration-300 ease-in-out">AKADEMI</a>
-                <a href="#" class="text-white text-2xl font-bold hover:text-blue-300 transition duration-300 ease-in-out">SERVICE</a>
-                <button class="text-blue-900 bg-blue-300 hover:bg-blue-200 text-2xl font-bold px-8 py-4 rounded-lg shadow-xl transition duration-300 ease-in-out">DAFTAR</button>
-            </nav>
-        </div>
-
-        <main class="flex-grow flex flex-col items-start justify-start p-4 text-white text-center mt-0 mb-0">
-            <div class="container mx-auto">
-                <img src="{% static 'img/BANNER.jpg'%}" class="w-full h-auto mb-8 rounded-xl shadow-lg transition transition-opacity">
-                <h1 class="text-3xl font-bold font-serif ">Ramai Pelajar Kami</h1>
-                <h1 class="text-3xl font-bold mb-4 font-serif leading-snug">Memenangi Kejohanan</h1>
-                <p class="font-serif">Sertai Kejohanan Di Seluruh Dunia</p>
-                <div class="mt-8 grid grid-cols-1 md:grid-cols-2 gap-4 w-full max-w-4xl mx-auto">
-
-
-                </div>
-            </div>
-        </main>
-
-        <div class="relative min-h-screen text-white flex flex-col items-start justify-start justify-center py-16 px-4 lg:px-16 overflow-hidden">
-        <div class="relative z-10 w-full max-w-7xl flex flex-col lg:flex-row items-center lg:items-start gap-8 lg:gap-12 p-4 md:p-8 rounded-lg">
-
-            <div class="w-full lg:w-1/2 relative rounded-lg overflow-hidden">
-            <img src="{% static 'img/IMAGE.png'%}" alt="Students activity" class="w-full h-auto object-cover rounded-lg">
-            </div>
-
-            <div class="w-full lg:w-1/2 flex flex-col justify-center lg:justify-start">
-            <h2 class="text-3xl md:text-4xl lg:text-5xl font-extrabold mb-4 leading-tight tracking-tight">
-                Kami Mempunyai Portfolio<br>Yang Berjaya
-            </h2>
-            <p class="text-base md:text-lg opacity-80 mb-8">
-            </p>
-
-            <div class="flex flex-col gap-4 w-full">
-                <div class="flex items-center gap-4 p-4 rounded-lg border border-white border-4">
-                <div class="flex-shrink-0 w-8 h-8 rounded-full bg-white bg-opacity-20 flex items-center justify-center">
-                    <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
-                </div>
-                <p class="text-lg font-semibold flex-grow">6 TAHUN PENGALAMAN</p>
-                </div>
-
-                <div class="flex items-center gap-4 p-4 rounded-lg border border-white border-4">
-                <div class="flex-shrink-0 w-8 h-8 rounded-full bg-white bg-opacity-20 flex items-center justify-center">
-                    <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354c.316-.316.791-.568 1.282-.74c.324-.112.66-.178 1-.178.68 0 1.34.205 1.907.575a.996.996 0 01.378.378c.37.567.575 1.227.575 1.907 0 .34-.066.676-.178 1-.172.491-.424.966-.74 1.282l-5.657 5.657a1 1 0 01-1.414 0l-5.657-5.657a1 1 0 010-1.414l5.657-5.657z"></path></svg>
-                </div>
-                <p class="text-lg font-semibold flex-grow">1670 PELAJAR BERDAFTAR SELURUH MALAYSIA</p>
-                </div>
-
-                <div class="flex items-center gap-4 p-4 rounded-lg border border-white border-4">
-                <div class="flex-shrink-0 w-8 h-8 rounded-full bg-white bg-opacity-20 flex items-center justify-center">
-                    <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h-5m-5 0h10M7 4h10M7 4V3a1 1 0 011-1h8a1 1 0 011 1v1M7 4h10m-10 16a2 2 0 002 2h6a2 2 0 002-2M12 12V3a1 1 0 011-1h.5a1 1 0 011 1v9a1 1 0 01-1 1h-.5a1 1 0 01-1-1z"></path></svg>
-                </div>
-                <p class="text-lg font-semibold flex-grow">62 JURULATIH BERPENGALAMAN</p>
-                </div>
-
-                <div class="flex items-center gap-4 p-4 rounded-lg border border-white border-4">
-                <div class="flex-shrink-0 w-8 h-8 rounded-full bg-white bg-opacity-20 flex items-center justify-center">
-                    <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5a2 2 0 00-2 2v2a2 2 0 002 2h14a2 2 0 002-2v-2a2 2 0 00-2-2z"></path></svg>
-                </div>
-                <p class="text-lg font-semibold flex-grow">247 KEJOHANAN DIMENANGI SEJAK 2019</p>
-                </div>
-            </div>
-            </div>
-        </div>
-        </div>
-
-        <div class="bg-white py-12 px-4 md:px-8 lg:px-16 text-center mt-0">
-
-            <div class="mb-12 flex justify-center">
-                <img src="{% static 'img/fann-academy-terengganu-chess-trainning-academy-belajar-strategi-bermain-chess-mudah-sertai-kami-02.png'%}" alt="Sertai Kami Funn Academy" class="w-full max-w-md md:max-w-lg lg:max-w-xl h-auto transition">
-            </div>
-
-            <div class="flex flex-col md:flex-row gap-6 md:gap-8 justify-center items-stretch mb-12">
-
-                <div class="w-full md:w-1/3 flex flex-col items-center bg-white rounded-lg shadow-lg p-4">
-                <img src="{% static 'img/photo_2020-02-22_23-36-43.jpg'%}" alt="Experienced Coaches" class="w-full h-48 object-cover rounded-lg mb-4">
-                <p class="text-gray-700 text-sm md:text-base text-center">
-                    Berikan jurulatih berpengalaman & bertauliah (FIDE Instructor)
-                </p>
-                </div>
-
-                <div class="w-full md:w-1/3 flex flex-col items-center bg-white rounded-lg shadow-lg p-4">
-                <img src="{% static 'img/gallery-09.jpg'%}" alt="Proven Syllabus" class="w-full h-48 object-cover rounded-lg mb-4">
-                <p class="text-gray-700 text-sm md:text-base text-center">
-                    Silibus pembelajaran tersusun yang terbukti dalam melahirkan ramai juara catur
-                </p>
-                </div>
-
-                <div class="w-full md:w-1/3 flex flex-col items-center bg-white rounded-lg shadow-lg p-4">
-                <img src="{% static 'img/gallery-06.jpg'%}" alt="Tournament Opportunities" class="w-full h-48 object-cover rounded-lg mb-4">
-                <p class="text-gray-700 text-sm md:text-base text-center">
-                    Peluang menyertai kejohanan seluruh Malaysia & menambah sijil kurikulum
-                </p>
-                </div>
-
-            </div>
-
-            <a href="#" class="inline-flex items-center px-8 py-4 border border-transparent text-base font-medium rounded-lg shadow-sm text-white bg-petrol-blue hover:bg-blue-800 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-petrol-blue">
-                KENAPA SERTAI KAMI?
-                <svg class="ml-3 -mr-1 h-5 w-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
-                <path fill-rule="evenodd" d="M10.293 15.707a1 1 0 010-1.414L14.586 10l-4.293-4.293a1 1 0 111.414-1.414l5 5a1 1 0 010 1.414l-5 5a1 1 0 01-1.414 0z" clip-rule="evenodd" />
-                </svg>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    
+</head>
+<body class="font-poppins text-gray-800">
+    <header class="bg-petrol-blue py-4 sticky top-0 z-50"> 
+        <div class="container mx-auto px-4 flex justify-between items-center">
+            <a href="{% url 'home' %}" class="flex items-center space-x-2"> {# Assuming 'home' is a Django URL name #}
+                <img src="{% static 'img/fann-academy-chess-training-center-white-logo.png' %}" alt="Super Fann Academy Logo" class="h-10">
+                <span class="text-xl font-bold hidden md:block mb-1" style="color: #39b5ff; text-shadow: 2px 2px 0px black;">Fann</span>
+                <span class="text-xl font-bold text-white hidden md:block mb-1">Academy</span>
             </a>
 
+            <nav class="hidden md:block">
+                <ul class="flex space-x-6">
+                    <li><a href="{% url 'home' %}" class="text-white hover:text-blue-300 font-medium">Akademi</a></li>
+                    <li><a href="#about" class="text-white hover:text-blue-300 font-medium">Servis</a></li>
+                    <li><a href="#program" class="text-white hover:text-blue-300 font-medium">Program</a></li>
+                    <li><a href="#jurulatih" class="text-white hover:text-blue-300 font-medium">Jurulatih</a></li>
+                    <li><a href="#footer" class="text-white hover:text-blue-300 font-medium">Kontak</a></li>
+                </ul>
+            </nav>
+            <a href="https://wa.me/60145349093?text=Hello%2C%20I%20Saya%20nak%20daftar!" class="relative z-10">
+                <button class="text-black px-5 py-2 rounded-full font-semibold hover:text-white transition duration-300" style="background-color: #39b5ff;">
+                Daftar Sekarang
+                </button>
+            </a>    
+            
+
+            <button class="md:hidden text-gray-800 text-2xl" id="mobile-menu-button">
+                <i class="fas fa-bars"></i>
+            </button>
         </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-white mt-2 py-2 shadow-lg rounded-b-lg">
+            <button id="close-mobile-menu" class="absolute top-2 right-4 text-gray-800 text-3xl">&times;</button>
+            <ul class="flex flex-col items-center space-y-3">
+                <li><a href="{% url 'home' %}" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Akademi</a></li>
+                <li><a href="#about" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Servis</a></li>
+                <li><a href="#program" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Program</a></li>
+                <li><a href="#jurulatih" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Jurulatih</a></li>
+                <li><a href="#footer" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Kontak</a></li>
+            </ul>
+        </div>
+    </header>
 
-        <footer class="p-4 text-white mt-8 device-width">
-            <div class="container mx-auto flex flex-col md:flex-row items-center justify-between">
-                <div class="mb-4 md:mb-0 text-center md:text-left">
-                    <a href="index.html" class="flex items-center">
-                        <img src="{% static 'img/fann-academy-chess-training-center-white-logo.png' %}" alt="Footer Logo" class="h-10 me-3">
-                        <span class="self-center text-2xl font-semibold whitespace-nowrap dark:text-white">Super Fann Academy</span>
-                    </a>
+    <!--BANNER-->
+
+    <section class="relative bg-petrol-blue py-10 md:py-16 overflow-hidden">
+        <div class="container mx-auto px-4 relative z-10" >
+            <img src="{% static 'img/BANNER.jpg' %}" alt="Super Fann Academy Banner" class="w-full h-auto object-cover" style="border-radius: 30px;">
+        </div>
+    </section>
+
+    <!--ABOUT US-->
+    <section id="about" class="py-16 bg-bright-blue">
+        <div class="container mx-auto px-4">
+            <img src="{% static 'img/fann-academy-terengganu-chess-trainning-academy-belajar-strategi-bermain-chess-mudah-sertai-kami-02.png' %}" alt="">
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 items-stretch">
+                <div class="bg-gray-50 p-6 rounded-lg shadow-md flex flex-col h-full">
+                    <img src="{% static 'img/instructor-teaching.jpg' %}" alt="Silibus" class="w-full h-48 object-cover rounded-md mb-4">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-2">Silibus</h3>
+                    <p class="text-gray-600 flex-grow">
+                        Pembelajaran tersusun yang terbukti dalam melahirkan ramai juara catur
+                    </p>
                 </div>
-
-                <div class="grid grid-cols-2 gap-8 sm:gap-6 sm:grid-cols-3">
-                    <div>
-                        <h1 class="mb-6 text-2xl font-semibold text-gray-900 uppercase dark:text-whit font-large">AKADEMI</h1>
-                        <ul class="text-gray-500 dark:text-gray-400 font-medium">
-                            <li class="mb-4">
-                                <a href="" class="hover:underline">| Kenali Jurulatih</a>
-                            </li>
-                            <li class="mb-4">
-                                <a href="" class="hover:underline">| Program & Kejohanan</a>
-                            </li>
-                            <li class="mb-4">
-                                <a href="" class="hover:underline">| Pencapaian Pelajar</a>
-                            </li>
-                            <li class="mb-4">
-                                <a href="" class="hover:underline">| Kerjaya</a>
-                            </li>
-                        </ul>
-                    </div>
-                    <div>
-                        <h1 class="mb-6 text-2xl font-semibold text-gray-900 uppercase dark:text-whit font-large">Servis</h1>
-                        <ul class="text-gray-500 dark:text-gray-400 font-medium">
-                            <li class="mb-4">
-                                <a href="" class="hover: underline">| Kelas Online</a>
-                            </li>
-                            <li class="mb-4">
-                                <a href="" class="hover: underline">| Kelas Bersemuka</a>
-                            </li>
-                            <li class="mb-4">
-                                <a href="" class="hover: underline">| Kem Cuti Sekolah</a>
-                            </li>
-                            <li class="mb-4">
-                                <a href="" class="hover: underline">| Kejohanan Catur</a>
-                            </li>
-                            <li class="mb-4">
-                                <a href="" class="hover: underline">| Chess Puzzle</a>
-                            </li>
-                        </ul>
-                    </div>
-
+                <div class="bg-gray-50 p-6 rounded-lg shadow-md flex flex-col h-full">
+                    <img src="{% static 'img/about-team.jpg' %}" alt="Team Pengajar" class="w-full h-48 object-cover rounded-md mb-4">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-2">Barisan Pengajar Berpengalaman</h3>
+                    <p class="text-gray-600 flex-grow">
+                        Mempunyai barisan jurulatih berpengalaman dan bertauliah (FIDE Instructor)
+                    </p>
                 </div>
-
-                <div class="flex flex-col md:flex-row md:items-center md:justify-end md:space-x-4 w-full md:w-auto">
-                    <nav class="flex flex-col md:flex-row md:space-x-4 mb-4 md:mb-0 text-center md:text-left">
-                        <a href="#" class="text-white-300 hover:text-white font-medium text-sm py-1 md:py-0 transition duration-300 ease-in-out">Terms of Service</a>
-                        <a href="#" class="text-white-300 hover:text-white text-sm font-medium py-1 md:py-0 transition duration-300 ease-in-out">Privacy Policy</a>
-                        <a href="#" class="text-white-300 hover:text-white text-sm font-medium py-1 md:py-0 transition duration-300 ease-in-out">Contact Us</a>
-                    </nav>
+                <div class="bg-gray-50 p-6 rounded-lg shadow-md flex flex-col h-full">
+                    <img src="{% static 'img/pertandingan.jpg' %}" alt="Pertandingan" class="w-full h-48 object-cover rounded-md mb-4">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-2">Peluang Pertandingan</h3>
+                    <p class="text-gray-600 flex-grow">
+                        Berpeluang untuk menyertai kejohanan seluruh Malaysia dan menambah sijil kokurikulum
+                    </p>
                 </div>
             </div>
-        </footer>
+        </div>
+    </section>
 
-        
-    </body>
+    <!--KELEBIHAN-->
+
+    <section class="bg-petrol-blue text-white py-16">
+        <div class="container mx-auto px-4 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+            <div class="flex justify-center md:justify-start">
+                <img src="{% static 'img/man-playing-chess.jpg' %}" alt="Man playing chess" class="rounded-lg shadow-lg max-w-full h-auto">
+            </div>
+
+            <div>
+                <h2 class="text-3xl md:text-4xl font-bold mb-8 text-center md:text-left">
+                    Kelebihan Bermain Catur
+                </h2>
+                <ul class="space-y-4">
+                    <li class="flex items-start">
+                        <i class="fas fa-brain text-yellow-400 text-2xl mr-4 mt-1"></i>
+                        <div>
+                            <h3 class="font-semibold text-xl mb-1">Meningkatkan IQ & Fokus </h3>
+                            <p class="text-gray-300">Catur melatih otak untuk menganalisis situasi, membuat strategi, dan memecahkan masalah kompleks.</p>
+                        </div>
+                    </li>
+                    <li class="flex items-start">
+                        <i class="fas fa-lightbulb text-yellow-400 text-2xl mr-4 mt-1"></i>
+                        <div>
+                            <h3 class="font-semibold text-xl mb-1">Melatih Kemahiran Matematik</h3>
+                            <p class="text-gray-300"> melatih kemahiran matematik melalui catur, yang menuntut fokus penuh untuk menganalisis pelbagai kemungkinan langkah dan impaknya</p>
+                        </div>
+                    </li>
+                    <li class="flex items-start">
+                        <i class="fas fa-chess-knight text-yellow-400 text-2xl mr-4 mt-1"></i>
+                        <div>
+                            <h3 class="font-semibold text-xl mb-1">Mengasah Ketajaman Berfikir</h3>
+                            <p class="text-gray-300">Pemain harus merancang beberapa langkah ke depan, untuk melawan reaksi lawan.</p>
+                        </div>
+                    </li>
+                    <li class="flex items-start">
+                        <i class="fas fa-award text-yellow-400 text-2xl mr-4 mt-1"></i>
+                        <div>
+                            <h3 class="font-semibold text-xl mb-1">Membina Keyakinan Diri</h3>
+                            <p class="text-gray-300">Catur mengajarkan pentingnya kesabaran dan ketahanan dalam menghadapi tantangan.</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    
+
+    <!--ALBUM-->
+
+    <section class="py-16 bg-bright-blue" id="album">
+        <div class="container mx-auto px-4 justify-center">
+            <img src="{% static 'img/TAJUK - GAMBAR KEJOHANAN.png' %}" alt="title-image" class="mx-auto block"> 
+            
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+                <div class="relative group rounded-lg overflow-hidden shadow-md bg-gray-100">
+                    <img src="{% static 'img/learning-session1.jpg' %}" alt="Sesi Belajar Catur" class="w-full h-48 object-cover transform group-hover:scale-105 transition duration-300">
+                    <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition duration-300">
+                        <p class="text-white text-lg font-semibold">Learning Session</p>
+                    </div>
+                </div>
+                <div class="relative group rounded-lg overflow-hidden shadow-md bg-gray-100">
+                    <img src="{% static 'img/group-practice.jpg' %}" alt="Latihan Kelompok" class="w-full h-48 object-cover transform group-hover:scale-105 transition duration-300">
+                    <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition duration-300">
+                        <p class="text-white text-lg font-semibold">Practice</p>
+                    </div>
+                </div>
+                <div class="relative group rounded-lg overflow-hidden shadow-md bg-gray-100">
+                    <img src="{% static 'img/instructor-teaching.jpg' %}" alt="Instruktur Mengajar" class="w-full h-48 object-cover transform group-hover:scale-105 transition duration-300">
+                    <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition duration-300">
+                        <p class="text-white text-lg font-semibold">Instructor</p>
+                    </div>
+                </div>
+                <div class="relative group rounded-lg overflow-hidden shadow-md bg-gray-100">
+                    <img src="{% static 'img/internal-tournament.jpg' %}" alt="Turnamen Internal" class="w-full h-48 object-cover transform group-hover:scale-105 transition duration-300">
+                    <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition duration-300">
+                        <p class="text-white text-lg font-semibold">Tournament</p>
+                    </div>
+                </div>
+                <div class="relative group rounded-lg overflow-hidden shadow-md bg-gray-100">
+                    <img src="{% static 'img/chess-discussion.jpg' %}" alt="Diskusi Catur" class="w-full h-48 object-cover transform group-hover:scale-105 transition duration-300">
+                    <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition duration-300">
+                        <p class="text-white text-lg font-semibold">Discussion</p>
+                    </div>
+                </div>
+                <div class="relative group rounded-lg overflow-hidden shadow-md bg-gray-100">
+                    <img src="{% static 'img/strategy-practice.jpg' %}" alt="Praktek Strategi" class="w-full h-48 object-cover transform group-hover:scale-105 transition duration-300">
+                    <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition duration-300">
+                        <p class="text-white text-lg font-semibold">Strategy Practice</p>
+                    </div>
+                </div>
+                <div class="relative group rounded-lg overflow-hidden shadow-md bg-gray-100">
+                    <img src="{% static 'img/Adidas.png' %}" alt="Kelas Online" class="w-full h-48 object-cover transform group-hover:scale-105 transition duration-300">
+                    <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition duration-300">
+                        <p class="text-white text-lg font-semibold">Online Class</p>
+                    </div>
+                </div>
+                <div class="relative group rounded-lg overflow-hidden shadow-md bg-gray-100">
+                    <img src="{% static 'img/certification.jpg' %}" alt="Sertifikasi" class="w-full h-48 object-cover transform group-hover:scale-105 transition duration-300">
+                    <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition duration-300">
+                        <p class="text-white text-lg font-semibold">Match</p>
+                    </div>
+                </div>
+                <div class="relative group rounded-lg overflow-hidden shadow-md bg-gray-100">
+                    <img src="{% static 'img/match2.jpg' %}" alt="Sertifikasi" class="w-full h-48 object-cover transform group-hover:scale-105 transition duration-300">
+                    <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition duration-300">
+                        <p class="text-white text-lg font-semibold">Match</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--PROGRAM-->
+
+    <section id="program" class="py-16 bg-gray-300">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-10">
+                Program & Kejohanan
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-lg shadow-xl hover:shadow-2xl transition duration-300 border border-gray-100">
+                    <img src="{% static 'images/program-dasar.jpg' %}" alt="Program Dasar" class="w-full h-40 object-cover rounded-md mb-4">
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Program Dasar Catur</h3>
+                    <p class="text-gray-600 mb-4">
+                        Untuk pemula yang ingin memahami dasar-dasar catur dari nol.
+                    </p>
+                    <ul class="text-left text-gray-700 mb-4 space-y-2">
+                        <li class="flex items-center"><i class="fas fa-check-circle text-green-500 mr-2"></i> Pengenalan Buah Catur</li>
+                        <li class="flex items-center"><i class="fas fa-check-circle text-green-500 mr-2"></i> Gerakan & Aturan Dasar</li>
+                        <li class="flex items-center"><i class="fas fa-check-circle text-green-500 mr-2"></i> Latihan Taktik Sederhana</li>
+                    </ul>
+                    <button class="bg-blue-100 text-blue-700 px-5 py-2 rounded-full font-semibold hover:bg-blue-200 transition duration-300">
+                        Lihat Detail
+                    </button>
+                </div>
+
+                <div class="bg-white p-6 rounded-lg shadow-xl hover:shadow-2xl transition duration-300 border border-gray-100">
+                    <img src="{% static 'images/program-menengah.jpg' %}" alt="Program Menengah" class="w-full h-40 object-cover rounded-md mb-4">
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Program Menengah Catur</h3>
+                    <p class="text-gray-600 mb-4">
+                        Tingkatkan keterampilan Anda dengan strategi dan taktik yang lebih kompleks.
+                    </p>
+                    <ul class="text-left text-gray-700 mb-4 space-y-2">
+                        <li class="flex items-center"><i class="fas fa-check-circle text-green-500 mr-2"></i> Strategi Pembukaan</li>
+                        <li class="flex items-center"><i class="fas fa-check-circle text-green-500 mr-2"></i> Teknik Middlegame</li>
+                        <li class="flex items-center"><i class="fas fa-check-circle text-green-500 mr-2"></i> Latihan Endgame</li>
+                    </ul>
+                    <button class="bg-blue-100 text-blue-700 px-5 py-2 rounded-full font-semibold hover:bg-blue-200 transition duration-300">
+                        Lihat Detail
+                    </button>
+                </div>
+
+                <div class="bg-white p-6 rounded-lg shadow-xl hover:shadow-2xl transition duration-300 border border-gray-100">
+                    <img src="{% static 'images/program-lanjutan.jpg' %}" alt="Program Lanjutan" class="w-full h-40 object-cover rounded-md mb-4">
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Program Lanjutan Catur</h3>
+                    <p class="text-gray-600 mb-4">
+                        Untuk pemain berpengalaman yang ingin mencapai level master.
+                    </p>
+                    <ul class="text-left text-gray-700 mb-4 space-y-2">
+                        <li class="flex items-center"><i class="fas fa-check-circle text-green-500 mr-2"></i> Analisis Permainan Master</li>
+                        <li class="flex items-center"><i class="fas fa-check-circle text-green-500 mr-2"></i> Psikologi Catur</li>
+                        <li class="flex items-center"><i class="fas fa-check-circle text-green-500 mr-2"></i> Persiapan Turnamen</li>
+                    </ul>
+                    <button class="bg-blue-100 text-blue-700 px-5 py-2 rounded-full font-semibold hover:bg-blue-200 transition duration-300">
+                        Lihat Detail
+                    </button>
+                </div>
+
+                <div class="bg-white p-6 rounded-lg shadow-xl hover:shadow-2xl transition duration-300 border border-gray-100">
+                    <img src="{% static 'images/kejohanan-bulanan.jpg' %}" alt="Kejohanan Bulanan" class="w-full h-40 object-cover rounded-md mb-4">
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Kejohanan Bulanan Funn</h3>
+                    <p class="text-gray-600 mb-4">
+                        Turnamen internal bulanan untuk menguji kemampuan dan mendapatkan pengalaman.
+                    </p>
+                    <ul class="text-left text-gray-700 mb-4 space-y-2">
+                        <li class="flex items-center"><i class="fas fa-calendar-alt text-blue-500 mr-2"></i> Setiap Bulan</li>
+                        <li class="flex items-center"><i class="fas fa-users text-blue-500 mr-2"></i> Terbuka untuk Semua Level</li>
+                        <li class="flex items-center"><i class="fas fa-trophy text-blue-500 mr-2"></i> Hadiah Menarik</li>
+                    </ul>
+                    <button class="bg-blue-100 text-blue-700 px-5 py-2 rounded-full font-semibold hover:bg-blue-200 transition duration-300">
+                        Daftar Kejohanan
+                    </button>
+                </div>
+
+                <div class="bg-white p-6 rounded-lg shadow-xl hover:shadow-2xl transition duration-300 border border-gray-100">
+                    <img src="{% static 'images/kejohanan-antar-sekolah.jpg' %}" alt="Kejohanan Antar Sekolah" class="w-full h-40 object-cover rounded-md mb-4">
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Kejohanan Antar Sekolah</h3>
+                    <p class="text-gray-600 mb-4">
+                        Kompetisi bergengsi antar sekolah untuk mencari bakat-bakat baru.
+                    </p>
+                    <ul class="text-left text-gray-700 mb-4 space-y-2">
+                        <li class="flex items-center"><i class="fas fa-calendar-alt text-blue-500 mr-2"></i> Jadwal Tahunan</li>
+                        <li class="flex items-center"><i class="fas fa-school text-blue-500 mr-2"></i> Perwakilan Sekolah</li>
+                        <li class="flex items-center"><i class="fas fa-medal text-blue-500 mr-2"></i> Kejuaraan Regional</li>
+                    </ul>
+                    <button class="bg-blue-100 text-blue-700 px-5 py-2 rounded-full font-semibold hover:bg-blue-200 transition duration-300">
+                        Info Lebih Lanjut
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<!--SECTION JURULATIH-->
+
+    <section id="jurulatih" class="py-16 bg-petrol-blue">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold text-white mb-10">
+                Jurulatih
+            </h2>
+        </div>
+        <div class="carousel-container">
+            <button class="nav-arrow left">‹</button>
+            <div class="carousel-track">
+                <div class="card" data-index="0">
+                    <img src="{% static 'img/Coach Aiman.png' %}" alt="Team Member 1">
+                </div>
+                <div class="card" data-index="1">
+                    <img src="{% static 'img/Coach Amin.png' %}" alt="Team Member 2">
+                </div>
+                <div class="card" data-index="2">
+                    <img src="{% static 'img/Coach Fadzli.png' %}" alt="Team Member 3">
+                </div>
+                <div class="card" data-index="3">
+                    <img src="{% static 'img/Coach Faiz.png' %}" alt="Team Member 4">
+                </div>
+                <div class="card" data-index="4">
+                    <img src="{% static 'img/Coach Hani.png' %}" alt="Team Member 5">
+                </div>
+                <div class="card" data-index="5">
+                    <img src="{% static 'img/Coach Joe.png' %}" alt="Team Member 6">
+                </div>
+                <div class="card" data-index="6">
+                    <img src="{% static 'img/Coach Khairi.png' %}" alt="Team Member 7">
+                </div>
+                <div class="card" data-index="7">
+                    <img src="{% static 'img/Coach Muaz.png' %}" alt="Team Member 8">
+                </div>
+                <div class="card" data-index="8">
+                    <img src="{% static 'img/Coach Yamin.png' %}" alt="Team Member 9">
+                </div>
+                
+            </div>
+            <button class="nav-arrow right bg-white">›</button>
+        </div>
+
+        <div class="member-info">
+            <h2 class="member-name"></h2>
+            <p class="member-role"></p>
+        </div>
+
+        <div class="dots">
+            <div class="dot active" data-index="0"></div>
+            <div class="dot" data-index="1"></div>
+            <div class="dot" data-index="2"></div>
+            <div class="dot" data-index="3"></div>
+            <div class="dot" data-index="4"></div>
+            <div class="dot" data-index="5"></div>
+        </div>
+    </section>
+
+
+    <section id="location" class="py-16 bg-gray-300">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-10">
+                Lokasi Fann Academy
+            </h2>
+            <div class="bg-white p-4 rounded-lg shadow-lg max-w-3xl mx-auto overflow-hidden">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3972.5976675410084!2d103.1389470123216!3d5.325277035900752!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31b7bf23c9792c69%3A0x38ff209af0ae129f!2sFANN%20ACADEMY!5e0!3m2!1sen!2smy!4v1748350574548!5m2!1sen!2smy" 
+                width="735" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+            <p class="text-gray-600 mt-6 text-lg">
+                No 13 , Tingkat, 2, Jalan Sultan Omar, Taman Sri Intan, 20300 Kuala Terengganu, Terengganu
+            </p>
+            
+        </div>
+    </section>
+
+    
+    <footer class="bg-petrol-blue text-gray-300 py-12" id="footer">
+        <div class="container mx-auto px-4 grid grid-cols-1 md:grid-cols-4 gap-8">
+            <div>
+                <a href="{% url 'home' %}" class="flex items-center space-x-2 mb-4">
+                    <img src="{% static 'img/fann-academy-chess-training-center-white-logo.png' %}" alt="Super Fann Academy Logo" class="h-40">
+                </a>
+                <span class="text-xl font-bold ml-3" style="color: #39b5ff; text-shadow: 2px 2px 0px black;">Fann</span>
+                <span class="text-xl font-bold text-white">Academy</span>
+                
+                
+            </div>
+
+            <div>
+                <h3 class="text-lg font-semibold text-white mb-4">Akademi</h3>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="#jurulatih" class="hover:text-white transition duration-200">| Kenali Jurulatih</a></li>
+                    <li><a href="#album" class="hover:text-white transition duration-200">| Album</a></li>
+                    <li><a href="#program" class="hover:text-white transition duration-200">| Program & Kejohanan</a></li>
+                    <li><a href="#location" class="hover:text-white transition duration-200">| Lokasi</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h3 class="text-lg font-semibold text-white mb-4">Servis</h3>
+                <ul class="space-y-2 text-sm">
+                    <li><i class="fas mr-2"></i>| Kelas Online</li>
+                    <li><i class="fas mr-2"></i>| Kelas Bersemuka</li>
+                    <li><i class="fas mr-2"></i>| Kem Cuti Sekolah</li>
+                    <li><i class="fas mr-2"></i>| Kejohanan Catur</li>
+                    <li><i class="fas mr-2"></i>| Chess Puzzle Challenge</li>
+                </ul>
+            </div>
+
+            <div>
+                <h3 class="text-lg font-semibold text-white mb-4">Media Sosial</h3>
+                <div class="flex space-x-4 text-2xl">
+                    <a href="https://www.facebook.com/people/FANN-Academy/100063498825991/" class="hover:text-white transition duration-200"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/fannacademyofficial/?hl=en" class="hover:text-white transition duration-200"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.tiktok.com/@fann.academy" class="hover:text-white transition duration-200"><i class="fab fa-tiktok"></i></a>
+                    
+                </div>
+            </div>
+        </div>
+        <div class="border-t border-gray-100 mt-8 pt-6 text-center text-sm text-gray-300">
+            <span>Hakcipta Terpelihara © {% now "Y" %} Super Fann Academy</span>
+            <span>| Managed By</span>
+            <span style="color: #c7c719;" class="font-bold">IMPEXA.MY</span>
+            
+        </div>
+    </footer>
+
+    
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const mobileMenuButton = document.getElementById('mobile-menu-button');
+            const mobileMenu = document.getElementById('mobile-menu');
+
+            if (mobileMenuButton && mobileMenu) {
+                mobileMenuButton.addEventListener('click', function() {
+                    mobileMenu.classList.toggle('hidden');
+                });
+
+                // Optional: Close menu when a link is clicked
+                const mobileLinks = mobileMenu.querySelectorAll('a');
+                mobileLinks.forEach(link => {
+                    link.addEventListener('click', () => {
+                        mobileMenu.classList.add('hidden');
+                    });
+                });
+            }
+        });
+    </script>
+</body>
 </html>
