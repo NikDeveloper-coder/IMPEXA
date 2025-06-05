@@ -7,18 +7,20 @@
     <title>Super Fann Academy - Home</title>
     <link href="{% static 'css/output.css' %}" rel="stylesheet">
     <link href="{% static 'css/style.css' %}" rel="stylesheet">
+    <link href="{% static 'css/input.css' %}" rel="stylesheet">
     <script src="{% static 'js/script.js' %}" defer></script>
     
 
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-    
+  
+
 </head>
 <body class="font-poppins text-gray-800">
     <header class="bg-petrol-blue py-4 sticky top-0 z-50"> 
-        <div class="container mx-auto px-4 flex justify-between items-center">
+        <div class="container mx-auto px-4 flex justify-between items-center slide-in">
             <a href="{% url 'home' %}" class="flex items-center space-x-2"> {# Assuming 'home' is a Django URL name #}
-                <img src="{% static 'img/fann-academy-chess-training-center-white-logo.png' %}" alt="Super Fann Academy Logo" class="h-10">
+                <img src="{% static 'img/fann-academy-chess-training-center-white-logo.png' %}" alt="Super Fann Academy Logo" class="h-10 fade-in">
                 <span class="text-xl font-bold hidden md:block mb-1" style="color: #39b5ff; text-shadow: 2px 2px 0px black;">Fann</span>
                 <span class="text-xl font-bold text-white hidden md:block mb-1">Academy</span>
             </a>
@@ -43,7 +45,7 @@
                 <i class="fas fa-bars"></i>
             </button>
         </div>
-        <div id="mobile-menu" class="hidden md:hidden bg-white mt-2 py-2 shadow-lg rounded-b-lg">
+        <div id="mobile-menu" class="hidden md:hidden bg-white mt-2 py-2 shadow-lg rounded-b-lg slide-in">
             <button id="close-mobile-menu" class="absolute top-2 right-4 text-gray-800 text-3xl">&times;</button>
             <ul class="flex flex-col items-center space-y-3">
                 <li><a href="{% url 'home' %}" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Akademi</a></li>
@@ -58,14 +60,14 @@
     <!--BANNER-->
 
     <section class="relative bg-petrol-blue py-10 md:py-16 overflow-hidden">
-        <div class="container mx-auto px-4 relative z-10" >
+        <div class="container mx-auto px-4 relative z-10 slide-in" >
             <img src="{% static 'img/BANNER.jpg' %}" alt="Super Fann Academy Banner" class="w-full h-auto object-cover" style="border-radius: 30px;">
         </div>
     </section>
 
     <!--ABOUT US-->
     <section id="about" class="py-16 bg-bright-blue">
-        <div class="container mx-auto px-4">
+        <div class="container mx-auto px-4 slide-in">
             <img src="{% static 'img/fann-academy-terengganu-chess-trainning-academy-belajar-strategi-bermain-chess-mudah-sertai-kami-02.png' %}" alt="">
             
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 items-stretch">
