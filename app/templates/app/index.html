@@ -13,7 +13,26 @@
 
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-  
+    
+    <style>
+        @keyframes appear {
+            from {
+                opacity: 0;
+                scale: 0.5;
+                background-color: var(--start-bg-color, #000);
+            }
+            to {
+                opacity: 1;
+                scale: 1;
+            }
+        }
+
+        .section {
+            animation: appear linear;
+            animation-timeline: view();
+            animation-range: entry 0% cover 40%;
+        }
+    </style>
 
 </head>
 <body class="font-poppins text-gray-800">
@@ -34,7 +53,7 @@
                     <li><a href="#footer" class="text-white hover:text-blue-300 font-medium">Kontak</a></li>
                 </ul>
             </nav>
-            <a href="https://wa.me/60145349093?text=Hello%2C%20I%20Saya%20nak%20daftar!" class="relative z-10">
+            <a href="https://wa.me/60145349093?text=Hello%2C%20%20Saya%20nak%20daftar!" class="relative z-10">
                 <button class="text-black px-5 py-2 rounded-full font-semibold hover:text-white transition duration-300" style="background-color: #39b5ff;">
                 Daftar Sekarang
                 </button>
@@ -59,14 +78,69 @@
 
     <!--BANNER-->
 
-    <section class="relative bg-petrol-blue py-10 md:py-16 overflow-hidden">
+    <section class="relative bg-petrol-blue py-24 md:py-16 overflow-hidden min-h-screen">
         <div class="container mx-auto px-4 relative z-10 slide-in" >
-            <img src="{% static 'img/BANNER.jpg' %}" alt="Super Fann Academy Banner" class="w-full h-auto object-cover" style="border-radius: 30px;">
+            <img src="{% static 'img/BANNER.jpg' %}" alt="Super Fann Academy Banner" class="w-full h-52 object-cover" style="border-radius: 30px;">
         </div>
+        
+        <div class="container mx-auto px-4 relative z-10 slide-in">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center text-white">
+            {# Left Column: Image and Caption #}
+            <div class="relative flex justify-center lg:justify-end"> {# Flex added to center image on smaller screens #}
+                <img src="{% static 'img/portfolio.png' %}" alt="Antara aktiviti yang dijalankan oleh Fann Academy" class="w-16 max-w-lg h-16 rounded-lg"> {# Added max-w-lg for image size control #}
+                
+                
+            </div>
+
+            {# Right Column: Text and Stats #}
+            <div>
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">
+                    Kami Mempunyai Portfolio
+                </h2>
+                
+
+                <div class="space-y-4">
+                    {# Stat 1: 6 TAHUN PENGALAMAN #}
+                    <div class="flex items-center p-4 border border-blue-400 rounded-lg bg-blue-800 bg-opacity-20 backdrop-blur-sm">
+                        <i class="fas fa-calendar-alt text-2xl text-blue-300 mr-4"></i>
+                        <div>
+                            <p class="font-bold text-xl">6 TAHUN PENGALAMAN</p>
+                        </div>
+                    </div>
+                    {# Stat 2: 1670 PELAJAR BERDAFTAR SELURUH MALAYSIA #}
+                    <div class="flex items-center p-4 border border-blue-400 rounded-lg bg-blue-800 bg-opacity-20 backdrop-blur-sm">
+                        <i class="fas fa-user-graduate text-2xl text-blue-300 mr-4"></i>
+                        <div>
+                            <p class="font-bold text-xl">1670 PELAJAR BERDAFTAR SELURUH MALAYSIA</p>
+                        </div>
+                    </div>
+                    {# Stat 3: 62 JURULATIH BERPENGALAMAN #}
+                    <div class="flex items-center p-4 border border-blue-400 rounded-lg bg-blue-800 bg-opacity-20 backdrop-blur-sm">
+                        <i class="fas fa-users text-2xl text-blue-300 mr-4"></i>
+                        <div>
+                            <p class="font-bold text-xl">62 JURULATIH BERPENGALAMAN</p>
+                        </div>
+                    </div>
+                    {# Stat 4: 247 KEJOHANAN DIMENANGI SEJAK 2019 #}
+                    <div class="flex items-center p-4 border border-blue-400 rounded-lg bg-blue-800 bg-opacity-20 backdrop-blur-sm">
+                        <i class="fas fa-trophy text-2xl text-blue-300 mr-4"></i>
+                        <div>
+                            <p class="font-bold text-xl">247 KEJOHANAN DIMENANGI SEJAK 2019</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+       
+    
+        
+        
     </section>
 
     <!--ABOUT US-->
-    <section id="about" class="py-16 bg-bright-blue">
+    <section id="about" class="py-16 bg-bright-blue min-h-screen section">
         <div class="container mx-auto px-4 slide-in">
             <img src="{% static 'img/fann-academy-terengganu-chess-trainning-academy-belajar-strategi-bermain-chess-mudah-sertai-kami-02.png' %}" alt="">
             
@@ -98,7 +172,7 @@
 
     <!--KELEBIHAN-->
 
-    <section class="bg-petrol-blue text-white py-16">
+    <section class="bg-petrol-blue text-white py-16  section">
         <div class="container mx-auto px-4 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
             <div class="flex justify-center md:justify-start">
                 <img src="{% static 'img/man-playing-chess.jpg' %}" alt="Man playing chess" class="rounded-lg shadow-lg max-w-full h-auto">
@@ -146,7 +220,7 @@
 
     <!--ALBUM-->
 
-    <section class="py-16 bg-bright-blue" id="album">
+    <section class="py-16 bg-bright-blue min-h-screen section" id="album">
         <div class="container mx-auto px-4 justify-center">
             <img src="{% static 'img/TAJUK - GAMBAR KEJOHANAN.png' %}" alt="title-image" class="mx-auto block"> 
             
@@ -211,90 +285,94 @@
 
     <!--PROGRAM-->
 
-    <section id="program" class="py-16 bg-gray-300">
+    <section id="program" class="py-16 bg-gray-300 min-h-screen section">
         <div class="container mx-auto px-4 text-center">
             <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-10">
                 Program & Kejohanan
             </h2>
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                <div class="bg-white p-6 rounded-lg shadow-xl hover:shadow-2xl transition duration-300 border border-gray-100">
-                    <img src="{% static 'images/program-dasar.jpg' %}" alt="Program Dasar" class="w-full h-40 object-cover rounded-md mb-4">
-                    <h3 class="text-xl font-bold text-gray-800 mb-2">Program Dasar Catur</h3>
-                    <p class="text-gray-600 mb-4">
-                        Untuk pemula yang ingin memahami dasar-dasar catur dari nol.
+                <div class="bg-petrol-blue p-6 rounded-lg shadow-xl hover:shadow-2xl transition duration-300 border border-gray-100">
+                    <img src="{% static 'img/fann-academy-terengganu-chess-trainning-academy-belajar-strategi-bermain-chess-mudah-daftar-class-beginner.png' %}" alt="Program Dasar" class="w-full h-40 object-cover rounded-md mb-4">
+                    <h3 class="text-xl font-bold text-white mb-2">Program Pengenalan Catur</h3>
+                    <p class="text-white mb-4">
+                        Bagi pelajar yang baru berkenalan dengan catur serta asas-asas permainan catur. 
                     </p>
-                    <ul class="text-left text-gray-700 mb-4 space-y-2">
-                        <li class="flex items-center"><i class="fas fa-check-circle text-green-500 mr-2"></i> Pengenalan Buah Catur</li>
-                        <li class="flex items-center"><i class="fas fa-check-circle text-green-500 mr-2"></i> Gerakan & Aturan Dasar</li>
-                        <li class="flex items-center"><i class="fas fa-check-circle text-green-500 mr-2"></i> Latihan Taktik Sederhana</li>
+                    <ul class="text-left text-white mb-4 space-y-2">
+                        <li class="flex items-center "><i class="fas fa-check-circle text-green-500 mr-2"></i> Pengenalan Buah Catur</li>
+                        <li class="flex items-center "><i class="fas fa-check-circle text-green-500 mr-2"></i> Gerakan & Aturan Catur</li>
+                        <li class="flex items-center "><i class="fas fa-check-circle text-green-500 mr-2"></i> Latihan Taktik Sederhana</li>
                     </ul>
-                    <button class="bg-blue-100 text-blue-700 px-5 py-2 rounded-full font-semibold hover:bg-blue-200 transition duration-300">
-                        Lihat Detail
-                    </button>
+                    
                 </div>
 
-                <div class="bg-white p-6 rounded-lg shadow-xl hover:shadow-2xl transition duration-300 border border-gray-100">
-                    <img src="{% static 'images/program-menengah.jpg' %}" alt="Program Menengah" class="w-full h-40 object-cover rounded-md mb-4">
-                    <h3 class="text-xl font-bold text-gray-800 mb-2">Program Menengah Catur</h3>
-                    <p class="text-gray-600 mb-4">
+                <div class="bg-petrol-blue p-6 rounded-lg shadow-xl hover:shadow-2xl transition duration-300 border border-gray-100">
+                    <img src="{% static 'img/fann-academy-terengganu-chess-trainning-academy-belajar-strategi-bermain-chess-mudah-daftar-class-intermidiate.png' %}" alt="Program Menengah" class="w-full h-40 object-cover rounded-md mb-4">
+                    <h3 class="text-xl font-bold text-white mb-2">Program Intermediate Catur</h3>
+                    <p class="text-white mb-4">
                         Tingkatkan keterampilan Anda dengan strategi dan taktik yang lebih kompleks.
                     </p>
-                    <ul class="text-left text-gray-700 mb-4 space-y-2">
-                        <li class="flex items-center"><i class="fas fa-check-circle text-green-500 mr-2"></i> Strategi Pembukaan</li>
-                        <li class="flex items-center"><i class="fas fa-check-circle text-green-500 mr-2"></i> Teknik Middlegame</li>
-                        <li class="flex items-center"><i class="fas fa-check-circle text-green-500 mr-2"></i> Latihan Endgame</li>
+                    <ul class="text-left text-white mb-4 space-y-2">
+                        <li class="flex items-center "><i class="fas fa-check-circle text-green-500 mr-2"></i> Strategi Pembukaan</li>
+                        <li class="flex items-center "><i class="fas fa-check-circle text-green-500 mr-2"></i> Teknik Middlegame</li>
+                        <li class="flex items-center "><i class="fas fa-check-circle text-green-500 mr-2"></i> Latihan Endgame</li>
                     </ul>
-                    <button class="bg-blue-100 text-blue-700 px-5 py-2 rounded-full font-semibold hover:bg-blue-200 transition duration-300">
-                        Lihat Detail
-                    </button>
+                    
                 </div>
 
-                <div class="bg-white p-6 rounded-lg shadow-xl hover:shadow-2xl transition duration-300 border border-gray-100">
-                    <img src="{% static 'images/program-lanjutan.jpg' %}" alt="Program Lanjutan" class="w-full h-40 object-cover rounded-md mb-4">
-                    <h3 class="text-xl font-bold text-gray-800 mb-2">Program Lanjutan Catur</h3>
-                    <p class="text-gray-600 mb-4">
+                <div class="bg-petrol-blue p-6 rounded-lg shadow-xl hover:shadow-2xl transition duration-300 border border-gray-100">
+                    <img src="{% static 'img/fann-academy-terengganu-chess-trainning-academy-belajar-strategi-bermain-chess-mudah-daftar-class-advance.png' %}" alt="Program Lanjutan" class="w-full h-40 object-cover rounded-md mb-4">
+                    <h3 class="text-xl font-bold text-white mb-2">Program Advanced Catur</h3>
+                    <p class="text-white mb-4">
                         Untuk pemain berpengalaman yang ingin mencapai level master.
                     </p>
-                    <ul class="text-left text-gray-700 mb-4 space-y-2">
+                    <ul class="text-left text-white mb-4 space-y-2">
                         <li class="flex items-center"><i class="fas fa-check-circle text-green-500 mr-2"></i> Analisis Permainan Master</li>
                         <li class="flex items-center"><i class="fas fa-check-circle text-green-500 mr-2"></i> Psikologi Catur</li>
-                        <li class="flex items-center"><i class="fas fa-check-circle text-green-500 mr-2"></i> Persiapan Turnamen</li>
+                        <li class="flex items-center"><i class="fas fa-check-circle text-green-500 mr-2"></i> Persiapan Pertandingan</li>
                     </ul>
-                    <button class="bg-blue-100 text-blue-700 px-5 py-2 rounded-full font-semibold hover:bg-blue-200 transition duration-300">
-                        Lihat Detail
-                    </button>
+                    
+                </div>
+                
+                <div class="bg-petrol-blue p-6 rounded-lg shadow-xl hover:shadow-2xl transition duration-300 border border-gray-100">
+                    <img src="{% static 'img/fann-academy-terengganu-chess-trainning-academy-belajar-strategi-bermain-chess-mudah-daftar-personal-class.png' %}" alt="Kejohanan Bulanan" class="w-full h-40 object-cover rounded-md mb-4">
+                    <h3 class="text-xl font-bold text-white mb-2">Program Personal Catur</h3>
+                    <p class="text-white mb-4">
+                        Pembelajaran secara personal dengan Coach termasuk semua level program.
+                    </p>
+                    <ul class="text-left text-white mb-4 space-y-2">
+                        <li class="flex items-center"><i class="fas fa-check-circle text-green-500 mr-2"></i> Pembelajaran Personal</li>
+                        <li class="flex items-center"><i class="fas fa-check-circle text-green-500 mr-2"></i> Terbuka untuk Semua Level</li>
+                        <li class="flex items-center"><i class="fas fa-check-circle text-green-500 mr-2"></i> Sesi One on One </li>
+                    </ul>
+                    
                 </div>
 
-                <div class="bg-white p-6 rounded-lg shadow-xl hover:shadow-2xl transition duration-300 border border-gray-100">
-                    <img src="{% static 'images/kejohanan-bulanan.jpg' %}" alt="Kejohanan Bulanan" class="w-full h-40 object-cover rounded-md mb-4">
-                    <h3 class="text-xl font-bold text-gray-800 mb-2">Kejohanan Bulanan Funn</h3>
-                    <p class="text-gray-600 mb-4">
-                        Turnamen internal bulanan untuk menguji kemampuan dan mendapatkan pengalaman.
+                <div class="bg-petrol-blue p-6 rounded-lg shadow-xl hover:shadow-2xl transition duration-300 border border-gray-100">
+                    <img src="{% static 'img/fann-academy-terengganu-chess-trainning-academy-belajar-strategi-bermain-chess-mudah-daftar-class-wokshop.png' %}" alt="Kejohanan Antar Sekolah" class="w-full h-40 object-cover rounded-md mb-4">
+                    <h3 class="text-xl font-bold text-white mb-2">Program Workshop Catur</h3>
+                    <p class="text-white mb-4">
+                        Program Workshop Catur dengan Pelajar berserta Coach bertujuan untuk mengasah kemahiran
                     </p>
-                    <ul class="text-left text-gray-700 mb-4 space-y-2">
-                        <li class="flex items-center"><i class="fas fa-calendar-alt text-blue-500 mr-2"></i> Setiap Bulan</li>
-                        <li class="flex items-center"><i class="fas fa-users text-blue-500 mr-2"></i> Terbuka untuk Semua Level</li>
-                        <li class="flex items-center"><i class="fas fa-trophy text-blue-500 mr-2"></i> Hadiah Menarik</li>
+                    <ul class="text-left text-white mb-4 space-y-2">
+                        <li class="flex items-center"><i class="fas fa-calendar-alt text-green-500 mr-2"></i> Praktis antara Pelajar</li>
+                        <li class="flex items-center"><i class="fas fa-school text-green-500 mr-2"></i> Nasihat Coach</li>
+                        <li class="flex items-center"><i class="fas fa-medal text-green-500 mr-2"></i> Mini Tournament</li>
                     </ul>
-                    <button class="bg-blue-100 text-blue-700 px-5 py-2 rounded-full font-semibold hover:bg-blue-200 transition duration-300">
-                        Daftar Kejohanan
-                    </button>
+                    
                 </div>
 
-                <div class="bg-white p-6 rounded-lg shadow-xl hover:shadow-2xl transition duration-300 border border-gray-100">
-                    <img src="{% static 'images/kejohanan-antar-sekolah.jpg' %}" alt="Kejohanan Antar Sekolah" class="w-full h-40 object-cover rounded-md mb-4">
-                    <h3 class="text-xl font-bold text-gray-800 mb-2">Kejohanan Antar Sekolah</h3>
-                    <p class="text-gray-600 mb-4">
-                        Kompetisi bergengsi antar sekolah untuk mencari bakat-bakat baru.
+                <div class="bg-petrol-blue p-6 rounded-lg shadow-xl hover:shadow-2xl transition duration-300 border border-gray-100">
+                    <img src="{% static 'img/fann-academy-terengganu-chess-trainning-academy-belajar-strategi-bermain-chess-mudah-daftar-class-intensive.png' %}" alt="Kejohanan Antar Sekolah" class="w-full h-40 object-cover rounded-md mb-4">
+                    <h3 class="text-xl font-bold text-white mb-2">Program Kejohanan</h3>
+                    <p class="text-white mb-4">
+                        Melahirkan semangat kompetitif dengan bertanding sesama pelajar
                     </p>
-                    <ul class="text-left text-gray-700 mb-4 space-y-2">
-                        <li class="flex items-center"><i class="fas fa-calendar-alt text-blue-500 mr-2"></i> Jadwal Tahunan</li>
-                        <li class="flex items-center"><i class="fas fa-school text-blue-500 mr-2"></i> Perwakilan Sekolah</li>
-                        <li class="flex items-center"><i class="fas fa-medal text-blue-500 mr-2"></i> Kejuaraan Regional</li>
+                    <ul class="text-left text-white mb-4 space-y-2">
+                        <li class="flex items-center"><i class="fas fa-calendar-alt text-green-500 mr-2"></i> Jadual Tahunan</li>
+                        <li class="flex items-center"><i class="fas fa-school text-green-500 mr-2"></i> Perwakilan Sekolah</li>
+                        <li class="flex items-center"><i class="fas fa-medal text-green-500 mr-2"></i> Kejuaraan Regional</li>
                     </ul>
-                    <button class="bg-blue-100 text-blue-700 px-5 py-2 rounded-full font-semibold hover:bg-blue-200 transition duration-300">
-                        Info Lebih Lanjut
-                    </button>
+                    
                 </div>
             </div>
         </div>
@@ -302,7 +380,7 @@
 
 <!--SECTION JURULATIH-->
 
-    <section id="jurulatih" class="py-16 bg-petrol-blue">
+    <section id="jurulatih" class="py-16 bg-petrol-blue min-h-screen section">
         <div class="container mx-auto px-4 text-center">
             <h2 class="text-3xl md:text-4xl font-bold text-white mb-10">
                 Jurulatih
@@ -359,7 +437,7 @@
     </section>
 
 
-    <section id="location" class="py-16 bg-gray-300">
+    <section id="location" class="py-16 bg-gray-300 min-h-screen section">
         <div class="container mx-auto px-4 text-center">
             <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-10">
                 Lokasi Fann Academy
@@ -376,7 +454,7 @@
     </section>
 
     
-    <footer class="bg-petrol-blue text-gray-300 py-12" id="footer">
+    <footer class="bg-petrol-blue text-gray-300 py-12 " id="footer">
         <div class="container mx-auto px-4 grid grid-cols-1 md:grid-cols-4 gap-8">
             <div>
                 <a href="{% url 'home' %}" class="flex items-center space-x-2 mb-4">
@@ -398,16 +476,7 @@
                 </ul>
             </div>
 
-            <div>
-                <h3 class="text-lg font-semibold text-white mb-4">Servis</h3>
-                <ul class="space-y-2 text-sm">
-                    <li><i class="fas mr-2"></i>| Kelas Online</li>
-                    <li><i class="fas mr-2"></i>| Kelas Bersemuka</li>
-                    <li><i class="fas mr-2"></i>| Kem Cuti Sekolah</li>
-                    <li><i class="fas mr-2"></i>| Kejohanan Catur</li>
-                    <li><i class="fas mr-2"></i>| Chess Puzzle Challenge</li>
-                </ul>
-            </div>
+            
 
             <div>
                 <h3 class="text-lg font-semibold text-white mb-4">Media Sosial</h3>

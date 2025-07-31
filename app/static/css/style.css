@@ -27,6 +27,7 @@ html {
 }
 
 .carousel-container {
+	all: unset;
     width: 100%;
     max-width: 1200px;
     height: 450px;
@@ -51,12 +52,14 @@ html {
 	transition: transform 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
 }
 
-.card {
+.custom-style .card {
+	all: unset;
 	position: absolute;
 	width: 200px;
 	height: 350px;
 	background: white;
 	border-radius: 20px;
+	box-sizing: border-box;
 	overflow: hidden;
 	box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
 	transition: all 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
@@ -273,4 +276,5 @@ html {
 		right: -70px;
 	}
 }
+
 
